@@ -3,9 +3,10 @@
   "fonte": "https://www.soultv.com.br/",
   "api": "https://cms.soultv.com.br/v1/brand?country=BR&language=pt&platform=web",
   "total_api": 77,
-  "total_ativos": 74,
-  "total_removidos_teste": 3,
+  "total_ativos": 75,
+  "total_removidos_teste": 2,
   "canais_ativos": [
+    "Canal do Boi",
     "TV Folha do Campo",
     "Tv História",
     "Veza TV",
@@ -89,18 +90,12 @@
       "motivo": "HTTP 403, conteúdo não reconhecido como HLS"
     },
     {
-      "name": "Canal do Boi",
-      "url": "https://cdn-tiva-aovivo3-equipea-com-br.soultv.com.br/aovivort/streams/FGPjVZA1EidEnBCn5502382962900440.m3u8",
-      "status": "inativo",
-      "motivo": "HTTP 404, conteúdo não reconhecido como HLS"
-    },
-    {
       "name": "Hip Hop Vai Além TV",
       "url": "https://stmv4.voxtvhd.com.br/carlosdavi6787/carlosdavi6787/playlist.m3u8",
       "status": "inativo",
       "motivo": "HTTP 403, conteúdo não reconhecido como HLS"
     }
   ],
-  "atualizado_em": "2026-11-30T06:08:24Z",
-  "duracao_segundos": 3.4
+  "atualizado_em": "2026-12-01T01:00:34Z",
+  "duracao_segundos": 6.0
 }
