@@ -29,6 +29,7 @@
     "TV DA QUEBRADA",
     "TV Sonata",
     "Vivax",
+    "Bem Melhor",
     "Assim é Portugal",
     "CNB American TV",
     "FMTV",
@@ -43,7 +44,6 @@
     "TV Marcheti",
     "VRT Channel",
     "WTV Brasil",
-    "TV A Folha",
     "Tv Grande Natal HDTV",
     "Pet Lovers TV",
     "TV + Pet",
@@ -83,6 +83,12 @@
   ],
   "falhas": [
     {
+      "name": "TV A Folha",
+      "url": "https://cdn-tiva-video01-logicahost-com-br.soultv.com.br/tvafolha/tvafolha/playlist.m3u8",
+      "status": "inativo",
+      "motivo": "HTTP 404, conteúdo não reconhecido como HLS"
+    },
+    {
       "name": "SescTV",
       "url": "https://hqf6tcxuhk.singularcdn.net.br/live/0195ede1-c23c-7078-8f2a-25f982a9fc91/playlist.m3u8",
       "status": "inativo",
@@ -93,14 +99,8 @@
       "url": "https://stmv4.voxtvhd.com.br/carlosdavi6787/carlosdavi6787/playlist.m3u8",
       "status": "inativo",
       "motivo": "HTTP 403, conteúdo não reconhecido como HLS"
-    },
-    {
-      "name": "Bem Melhor",
-      "url": "https://cdn-tiva-video01-logicahost-com-br.soultv.com.br/bemmelhor/bemmelhor/playlist.m3u8",
-      "status": "inativo",
-      "motivo": "HTTP 404, conteúdo não reconhecido como HLS"
     }
   ],
-  "atualizado_em": "2026-12-05T15:27:19Z",
-  "duracao_segundos": 6.18
+  "atualizado_em": "2026-12-05T23:50:01Z",
+  "duracao_segundos": 5.12
 }
