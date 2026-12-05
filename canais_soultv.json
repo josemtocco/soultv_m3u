@@ -259,17 +259,6 @@
     "teste": "HTTP 200"
   },
   {
-    "id": "66",
-    "name": "Bem Melhor",
-    "logo": "https://stsoultvbrs.blob.core.windows.net/media/brand/Logo_Reduz.png",
-    "url": "https://cdn-tiva-video01-logicahost-com-br.soultv.com.br/bemmelhor/bemmelhor/playlist.m3u8",
-    "categories": [
-      "Gastronomia"
-    ],
-    "status": "ativo",
-    "teste": "HTTP 200"
-  },
-  {
     "id": "54",
     "name": "Assim é Portugal",
     "logo": "https://stsoultvbrs.blob.core.windows.net/media/brand/tvportugal-logo.png",
@@ -422,6 +411,17 @@
     ],
     "status": "ativo",
     "teste": "HTTP 206"
+  },
+  {
+    "id": "87",
+    "name": "TV A Folha",
+    "logo": "https://stsoultvbrs.blob.core.windows.net/media/brand/logo-tvfolha_reduz.png",
+    "url": "https://cdn-tiva-video01-logicahost-com-br.soultv.com.br/tvafolha/tvafolha/playlist.m3u8",
+    "categories": [
+      "Música"
+    ],
+    "status": "ativo",
+    "teste": "HTTP 200"
   },
   {
     "id": "61",
@@ -792,6 +792,17 @@
     "name": "SBC",
     "logo": "https://stsoultvbrs.blob.core.windows.net/media/brand/logo_SBC_100_x_100.png",
     "url": "https://cdn-tiva-video01-brascast-com.soultv.com.br/rede1250/rede1250/playlist.m3u8",
+    "categories": [
+      "Variedades"
+    ],
+    "status": "ativo",
+    "teste": "HTTP 206"
+  },
+  {
+    "id": "332",
+    "name": "TV Judaica",
+    "logo": "https://stsoultvbrs.blob.core.windows.net/media/brand/TV_Judaica_100x100.png",
+    "url": "https://cdn-tiva-br5093-streamingdevideo-com-br.soultv.com.br/tvjudaica/tvjudaica/playlist.m3u8",
     "categories": [
       "Variedades"
     ],
