@@ -3,8 +3,8 @@
   "fonte": "https://www.soultv.com.br/",
   "api": "https://cms.soultv.com.br/v1/brand?country=BR&language=pt&platform=web",
   "total_api": 77,
-  "total_ativos": 75,
-  "total_removidos_teste": 2,
+  "total_ativos": 72,
+  "total_removidos_teste": 5,
   "canais_ativos": [
     "Canal do Boi",
     "TV Folha do Campo",
@@ -37,7 +37,6 @@
     "Peru Channel",
     "TV Florida",
     "TV Portuguesa",
-    "AG Tv",
     "RIT TV",
     "TV Difusão",
     "TV Mais Brasil",
@@ -77,8 +76,6 @@
     "DM Kids TV",
     "Kanuca TV Brasil",
     "Kids Mais",
-    "Rede SDP TV",
-    "SBC",
     "TV Judaica",
     "TV Rede Mais Familia"
   ],
@@ -94,8 +91,26 @@
       "url": "https://stmv4.voxtvhd.com.br/carlosdavi6787/carlosdavi6787/playlist.m3u8",
       "status": "inativo",
       "motivo": "HTTP 403, conteúdo não reconhecido como HLS"
+    },
+    {
+      "name": "AG Tv",
+      "url": "https://cdn-tiva-video01-brascast-com.soultv.com.br/grezzana1839/grezzana1839/playlist.m3u8",
+      "status": "inativo",
+      "motivo": "ReadTimeout: HTTPSConnectionPool(host='cdn-tiva-video01-brascast-com.soultv.com.br', port=443): Read timed out. (read timeout=12)"
+    },
+    {
+      "name": "SBC",
+      "url": "https://cdn-tiva-video01-brascast-com.soultv.com.br/rede1250/rede1250/playlist.m3u8",
+      "status": "inativo",
+      "motivo": "ReadTimeout: HTTPSConnectionPool(host='cdn-tiva-video01-brascast-com.soultv.com.br', port=443): Read timed out. (read timeout=12)"
+    },
+    {
+      "name": "Rede SDP TV",
+      "url": "https://cdn-tiva-video01-brascast-com.soultv.com.br/rede8652/rede8652/playlist.m3u8",
+      "status": "inativo",
+      "motivo": "ReadTimeout: HTTPSConnectionPool(host='cdn-tiva-video01-brascast-com.soultv.com.br', port=443): Read timed out. (read timeout=12)"
     }
   ],
-  "atualizado_em": "2026-12-06T15:14:34Z",
-  "duracao_segundos": 4.75
+  "atualizado_em": "2026-12-06T23:54:36Z",
+  "duracao_segundos": 14.79
 }

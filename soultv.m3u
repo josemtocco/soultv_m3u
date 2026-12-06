@@ -94,9 +94,6 @@ https://cdn-tiva-srv6-zcast-com-br.soultv.com.br/tvfloridausa/tvfloridausa/playl
 #EXTINF:-1 tvg-id="220" tvg-name="TV Portuguesa" tvg-logo="https://stsoultvbrs.blob.core.windows.net/media/brand/LOGO_sem_fundo_03.png" group-title="Internacional",TV Portuguesa
 https://tvportuguesa.myemail.pt:8888/live/stream1_aac/index.m3u8
 
-#EXTINF:-1 tvg-id="115" tvg-name="AG Tv" tvg-logo="https://stsoultvbrs.blob.core.windows.net/media/brand/LOGO_YOUTUBE_100100px_ZfxeqjJ.png" group-title="Minas",AG Tv
-https://cdn-tiva-video01-brascast-com.soultv.com.br/grezzana1839/grezzana1839/playlist.m3u8
-
 #EXTINF:-1 tvg-id="286" tvg-name="RIT TV" tvg-logo="https://stsoultvbrs.blob.core.windows.net/media/brand/1399_-_logo_100x100.png" group-title="Minas",RIT TV
 https://cdn-tiva-acesso-ecast-site.soultv.com.br/live/ritlive.m3u8
 
@@ -213,12 +210,6 @@ https://cdn-tiva-video08-logicahost-com-br.soultv.com.br/kanucatv/kanucatv/playl
 
 #EXTINF:-1 tvg-id="183" tvg-name="Kids Mais" tvg-logo="https://stsoultvbrs.blob.core.windows.net/media/brand/unnamed.png" group-title="Variedades",Kids Mais
 https://cdn-tiva-stmv1-transmissaodigital-com.soultv.com.br/tvkidmais/tvkidmais/playlist.m3u8
-
-#EXTINF:-1 tvg-id="172" tvg-name="Rede SDP TV" tvg-logo="https://stsoultvbrs.blob.core.windows.net/media/brand/icone-sbp_V63iUmT.png" group-title="Variedades",Rede SDP TV
-https://cdn-tiva-video01-brascast-com.soultv.com.br/rede8652/rede8652/playlist.m3u8
-
-#EXTINF:-1 tvg-id="313" tvg-name="SBC" tvg-logo="https://stsoultvbrs.blob.core.windows.net/media/brand/logo_SBC_100_x_100.png" group-title="Variedades",SBC
-https://cdn-tiva-video01-brascast-com.soultv.com.br/rede1250/rede1250/playlist.m3u8
 
 #EXTINF:-1 tvg-id="332" tvg-name="TV Judaica" tvg-logo="https://stsoultvbrs.blob.core.windows.net/media/brand/TV_Judaica_100x100.png" group-title="Variedades",TV Judaica
 https://cdn-tiva-br5093-streamingdevideo-com-br.soultv.com.br/tvjudaica/tvjudaica/playlist.m3u8
