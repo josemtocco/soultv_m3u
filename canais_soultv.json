@@ -347,6 +347,17 @@
     "teste": "HTTP 200"
   },
   {
+    "id": "115",
+    "name": "AG Tv",
+    "logo": "https://stsoultvbrs.blob.core.windows.net/media/brand/LOGO_YOUTUBE_100100px_ZfxeqjJ.png",
+    "url": "https://cdn-tiva-video01-brascast-com.soultv.com.br/grezzana1839/grezzana1839/playlist.m3u8",
+    "categories": [
+      "Minas"
+    ],
+    "status": "ativo",
+    "teste": "HTTP 206"
+  },
+  {
     "id": "286",
     "name": "RIT TV",
     "logo": "https://stsoultvbrs.blob.core.windows.net/media/brand/1399_-_logo_100x100.png",
@@ -770,6 +781,28 @@
     "name": "Kids Mais",
     "logo": "https://stsoultvbrs.blob.core.windows.net/media/brand/unnamed.png",
     "url": "https://cdn-tiva-stmv1-transmissaodigital-com.soultv.com.br/tvkidmais/tvkidmais/playlist.m3u8",
+    "categories": [
+      "Variedades"
+    ],
+    "status": "ativo",
+    "teste": "HTTP 206"
+  },
+  {
+    "id": "172",
+    "name": "Rede SDP TV",
+    "logo": "https://stsoultvbrs.blob.core.windows.net/media/brand/icone-sbp_V63iUmT.png",
+    "url": "https://cdn-tiva-video01-brascast-com.soultv.com.br/rede8652/rede8652/playlist.m3u8",
+    "categories": [
+      "Variedades"
+    ],
+    "status": "ativo",
+    "teste": "HTTP 206"
+  },
+  {
+    "id": "313",
+    "name": "SBC",
+    "logo": "https://stsoultvbrs.blob.core.windows.net/media/brand/logo_SBC_100_x_100.png",
+    "url": "https://cdn-tiva-video01-brascast-com.soultv.com.br/rede1250/rede1250/playlist.m3u8",
     "categories": [
       "Variedades"
     ],
