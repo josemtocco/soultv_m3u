@@ -238,13 +238,13 @@
     "id": "105",
     "name": "TV Sonata",
     "logo": "https://stsoultvbrs.blob.core.windows.net/media/brand/logo-tvsonata.png",
-    "url": "https://cdn-tiva-video04-logicahost-com-br.soultv.com.br/isonata/isonata/playlist.m3u8",
+    "url": "https://play.tvsonata.com.br/LiveApp/streams/tvsonata.m3u8",
     "categories": [
       "Filmes / Séries",
       "Entretenimento"
     ],
     "status": "ativo",
-    "teste": "HTTP 200"
+    "teste": "HTTP 206"
   },
   {
     "id": "265",

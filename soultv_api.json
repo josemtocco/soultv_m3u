@@ -306,7 +306,7 @@
       "main_video_position_x": 0,
       "main_video_position_y": 0,
       "is_select_live_tv": true,
-      "url_live_streaming": "https://cdn-tiva-video04-logicahost-com-br.soultv.com.br/isonata/isonata/playlist.m3u8",
+      "url_live_streaming": "https://play.tvsonata.com.br/LiveApp/streams/tvsonata.m3u8",
       "type_mode": "c",
       "description": "Assista TV Sonata na Soul TV. TV Sonata. Conectada em Você!",
       "pos": 21.0,
