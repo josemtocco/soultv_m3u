@@ -82,9 +82,6 @@ https://cdn-tiva-5cf4a2c2512a2-streamlock-net.soultv.com.br/tvcnbamerican/tvcnba
 #EXTINF:-1 tvg-id="263" tvg-name="FMTV" tvg-logo="https://stsoultvbrs.blob.core.windows.net/media/brand/LOGO_FMTV_100x100.png" group-title="Internacional",FMTV
 https://cdn-tiva-video08-logicahost-com-br.soultv.com.br/fmtvbr/fmtvbr/playlist.m3u8
 
-#EXTINF:-1 tvg-id="118" tvg-name="Onda Digital TV" tvg-logo="https://stsoultvbrs.blob.core.windows.net/media/brand/LOGO_100_X_100.png" group-title="Internacional",Onda Digital TV
-https://cdn-tiva-live-ondadigitaltv-com.soultv.com.br/ODTV/index.m3u8
-
 #EXTINF:-1 tvg-id="114" tvg-name="Peru Channel" tvg-logo="https://stsoultvbrs.blob.core.windows.net/media/brand/LogobTRANSPARENTE_100x100.png" group-title="Internacional",Peru Channel
 https://cdn-tiva-video04-logicahost-com-br.soultv.com.br/entertainmentplay/entertainmentplay/playlist.m3u8
 
@@ -114,6 +111,12 @@ https://cdn-tiva-sistemavrt2023-vrtchannel-tv-br.soultv.com.br/hybrid/play.m3u8
 
 #EXTINF:-1 tvg-id="148" tvg-name="WTV Brasil" tvg-logo="https://stsoultvbrs.blob.core.windows.net/media/brand/Logo-100x100.png" group-title="Minas",WTV Brasil
 https://cdn-tiva-stmv7-samcast-com-br.soultv.com.br/wtvbrasil/wtvbrasil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="258" tvg-name="Hip Hop Vai Além TV" tvg-logo="https://stsoultvbrs.blob.core.windows.net/media/brand/02_-_100x100_Logotipo.png" group-title="Música",Hip Hop Vai Além TV
+https://stmv4.voxtvhd.com.br/carlosdavi6787/carlosdavi6787/playlist.m3u8
+
+#EXTINF:-1 tvg-id="87" tvg-name="TV A Folha" tvg-logo="https://stsoultvbrs.blob.core.windows.net/media/brand/logo-tvfolha_reduz.png" group-title="Música",TV A Folha
+https://cdn-tiva-video01-logicahost-com-br.soultv.com.br/tvafolha/tvafolha/playlist.m3u8
 
 #EXTINF:-1 tvg-id="61" tvg-name="Tv Grande Natal HDTV" tvg-logo="https://stsoultvbrs.blob.core.windows.net/media/brand/logo-tvgrande_oWDAuUv_6EznC9m.jpg" group-title="Música",Tv Grande Natal HDTV
 https://cdn-tiva-tvgrandenatalhdtv-duckdns-org.soultv.com.br/hls/live.m3u8
