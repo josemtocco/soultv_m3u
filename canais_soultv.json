@@ -303,6 +303,17 @@
     "teste": "HTTP 200"
   },
   {
+    "id": "118",
+    "name": "Onda Digital TV",
+    "logo": "https://stsoultvbrs.blob.core.windows.net/media/brand/LOGO_100_X_100.png",
+    "url": "https://cdn-tiva-live-ondadigitaltv-com.soultv.com.br/ODTV/index.m3u8",
+    "categories": [
+      "Internacional"
+    ],
+    "status": "ativo",
+    "teste": "HTTP 206"
+  },
+  {
     "id": "114",
     "name": "Peru Channel",
     "logo": "https://stsoultvbrs.blob.core.windows.net/media/brand/LogobTRANSPARENTE_100x100.png",
@@ -408,17 +419,6 @@
     "url": "https://cdn-tiva-stmv7-samcast-com-br.soultv.com.br/wtvbrasil/wtvbrasil/playlist.m3u8",
     "categories": [
       "Minas"
-    ],
-    "status": "ativo",
-    "teste": "HTTP 206"
-  },
-  {
-    "id": "258",
-    "name": "Hip Hop Vai Além TV",
-    "logo": "https://stsoultvbrs.blob.core.windows.net/media/brand/02_-_100x100_Logotipo.png",
-    "url": "https://stmv4.voxtvhd.com.br/carlosdavi6787/carlosdavi6787/playlist.m3u8",
-    "categories": [
-      "Música"
     ],
     "status": "ativo",
     "teste": "HTTP 206"
@@ -742,6 +742,17 @@
     ],
     "status": "ativo",
     "teste": "HTTP 200"
+  },
+  {
+    "id": "304",
+    "name": "Canal 25",
+    "logo": "https://stsoultvbrs.blob.core.windows.net/media/brand/Logotipo.png",
+    "url": "https://cdn-tiva-stream01-msolutionbrasil-com-br.soultv.com.br/hls/canal25/live.m3u8",
+    "categories": [
+      "Variedades"
+    ],
+    "status": "ativo",
+    "teste": "HTTP 206"
   },
   {
     "id": "247",

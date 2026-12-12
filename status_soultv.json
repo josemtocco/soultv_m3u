@@ -3,8 +3,8 @@
   "fonte": "https://www.soultv.com.br/",
   "api": "https://cms.soultv.com.br/v1/brand?country=BR&language=pt&platform=web",
   "total_api": 77,
-  "total_ativos": 74,
-  "total_removidos_teste": 3,
+  "total_ativos": 75,
+  "total_removidos_teste": 2,
   "canais_ativos": [
     "Canal do Boi",
     "TV Folha do Campo",
@@ -33,6 +33,7 @@
     "Assim é Portugal",
     "CNB American TV",
     "FMTV",
+    "Onda Digital TV",
     "Peru Channel",
     "TV Florida",
     "TV Portuguesa",
@@ -43,7 +44,6 @@
     "TV Marcheti",
     "VRT Channel",
     "WTV Brasil",
-    "Hip Hop Vai Além TV",
     "TV A Folha",
     "Tv Grande Natal HDTV",
     "Pet Lovers TV",
@@ -73,6 +73,7 @@
     "Astral TV",
     "Tv Adorar",
     "Adesso TV",
+    "Canal 25",
     "DM Kids TV",
     "Kanuca TV Brasil",
     "Kids Mais",
@@ -89,18 +90,12 @@
       "motivo": "HTTP 403, conteúdo não reconhecido como HLS"
     },
     {
-      "name": "Onda Digital TV",
-      "url": "https://cdn-tiva-live-ondadigitaltv-com.soultv.com.br/ODTV/index.m3u8",
+      "name": "Hip Hop Vai Além TV",
+      "url": "https://stmv4.voxtvhd.com.br/carlosdavi6787/carlosdavi6787/playlist.m3u8",
       "status": "inativo",
-      "motivo": "HTTP 404, conteúdo não reconhecido como HLS"
-    },
-    {
-      "name": "Canal 25",
-      "url": "https://cdn-tiva-stream01-msolutionbrasil-com-br.soultv.com.br/hls/canal25/live.m3u8",
-      "status": "inativo",
-      "motivo": "HTTP 404, conteúdo não reconhecido como HLS"
+      "motivo": "HTTP 403, conteúdo não reconhecido como HLS"
     }
   ],
-  "atualizado_em": "2026-12-11T08:52:59Z",
-  "duracao_segundos": 3.83
+  "atualizado_em": "2026-12-12T05:05:00Z",
+  "duracao_segundos": 8.64
 }
