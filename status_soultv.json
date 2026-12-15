@@ -3,8 +3,8 @@
   "fonte": "https://www.soultv.com.br/",
   "api": "https://cms.soultv.com.br/v1/brand?country=BR&language=pt&platform=web",
   "total_api": 77,
-  "total_ativos": 75,
-  "total_removidos_teste": 2,
+  "total_ativos": 72,
+  "total_removidos_teste": 5,
   "canais_ativos": [
     "Canal do Boi",
     "TV Folha do Campo",
@@ -42,7 +42,6 @@
     "TV Difusão",
     "TV Mais Brasil",
     "TV Marcheti",
-    "VRT Channel",
     "WTV Brasil",
     "TV A Folha",
     "Tv Grande Natal HDTV",
@@ -70,10 +69,8 @@
     "Tv Nova Nordeste",
     "TV PAMPA",
     "TV Votorantim",
-    "Astral TV",
     "Tv Adorar",
     "Adesso TV",
-    "Canal 25",
     "DM Kids TV",
     "Kanuca TV Brasil",
     "Kids Mais",
@@ -84,18 +81,36 @@
   ],
   "falhas": [
     {
+      "name": "Astral TV",
+      "url": "https://cdn-tiva-maystreaming-cloudecast-com.soultv.com.br/astraltv/index.m3u8",
+      "status": "inativo",
+      "motivo": "HTTP 404, conteúdo não reconhecido como HLS"
+    },
+    {
       "name": "SescTV",
       "url": "https://hqf6tcxuhk.singularcdn.net.br/live/0195ede1-c23c-7078-8f2a-25f982a9fc91/playlist.m3u8",
       "status": "inativo",
       "motivo": "HTTP 403, conteúdo não reconhecido como HLS"
     },
     {
+      "name": "VRT Channel",
+      "url": "https://cdn-tiva-sistemavrt2023-vrtchannel-tv-br.soultv.com.br/hybrid/play.m3u8",
+      "status": "inativo",
+      "motivo": "HTTP 404, conteúdo não reconhecido como HLS"
+    },
+    {
       "name": "Hip Hop Vai Além TV",
       "url": "https://stmv4.voxtvhd.com.br/carlosdavi6787/carlosdavi6787/playlist.m3u8",
       "status": "inativo",
       "motivo": "HTTP 403, conteúdo não reconhecido como HLS"
+    },
+    {
+      "name": "Canal 25",
+      "url": "https://cdn-tiva-stream01-msolutionbrasil-com-br.soultv.com.br/hls/canal25/live.m3u8",
+      "status": "inativo",
+      "motivo": "HTTP 404, conteúdo não reconhecido como HLS"
     }
   ],
-  "atualizado_em": "2026-12-14T03:13:45Z",
-  "duracao_segundos": 3.35
+  "atualizado_em": "2026-12-15T00:30:20Z",
+  "duracao_segundos": 4.34
 }

@@ -400,17 +400,6 @@
     "teste": "HTTP 206"
   },
   {
-    "id": "69",
-    "name": "VRT Channel",
-    "logo": "https://stsoultvbrs.blob.core.windows.net/media/brand/VRT_LOGO_BRANCO-01_baixa.png",
-    "url": "https://cdn-tiva-sistemavrt2023-vrtchannel-tv-br.soultv.com.br/hybrid/play.m3u8",
-    "categories": [
-      "Minas"
-    ],
-    "status": "ativo",
-    "teste": "HTTP 206"
-  },
-  {
     "id": "148",
     "name": "WTV Brasil",
     "logo": "https://stsoultvbrs.blob.core.windows.net/media/brand/Logo-100x100.png",
@@ -709,17 +698,6 @@
     "teste": "HTTP 206"
   },
   {
-    "id": "137",
-    "name": "Astral TV",
-    "logo": "https://stsoultvbrs.blob.core.windows.net/media/brand/Logoclaro_100X100px.png",
-    "url": "https://cdn-tiva-maystreaming-cloudecast-com.soultv.com.br/astraltv/index.m3u8",
-    "categories": [
-      "Religioso"
-    ],
-    "status": "ativo",
-    "teste": "HTTP 206"
-  },
-  {
     "id": "236",
     "name": "Tv Adorar",
     "logo": "https://stsoultvbrs.blob.core.windows.net/media/brand/Logo_Adorar_100x100.png",
@@ -740,17 +718,6 @@
     ],
     "status": "ativo",
     "teste": "HTTP 200"
-  },
-  {
-    "id": "304",
-    "name": "Canal 25",
-    "logo": "https://stsoultvbrs.blob.core.windows.net/media/brand/Logotipo.png",
-    "url": "https://cdn-tiva-stream01-msolutionbrasil-com-br.soultv.com.br/hls/canal25/live.m3u8",
-    "categories": [
-      "Variedades"
-    ],
-    "status": "ativo",
-    "teste": "HTTP 206"
   },
   {
     "id": "247",
