@@ -9,6 +9,7 @@
     "Canal do Boi",
     "TV Folha do Campo",
     "Tv História",
+    "Veza TV",
     "Viva e Eduque",
     "AWTV",
     "Q Tal Channel",
@@ -18,6 +19,7 @@
     "TV Clube",
     "TV CNB",
     "Tv Estilo",
+    "TV Sonata",
     "Atitude New",
     "CANAL START",
     "RS SPORTS",
@@ -42,7 +44,6 @@
     "TV Marcheti",
     "VRT Channel",
     "WTV Brasil",
-    "TV A Folha",
     "Tv Grande Natal HDTV",
     "Pet Lovers TV",
     "TV + Pet",
@@ -68,7 +69,6 @@
     "Tv Nova Nordeste",
     "TV PAMPA",
     "TV Votorantim",
-    "Astral TV",
     "Adesso TV",
     "Canal 25",
     "DM Kids TV",
@@ -81,8 +81,8 @@
   ],
   "falhas": [
     {
-      "name": "Tv Adorar",
-      "url": "https://cdn-tiva-isaocorp-cloudecast-com.soultv.com.br/tvadorar/index.m3u8",
+      "name": "TV A Folha",
+      "url": "https://cdn-tiva-video01-logicahost-com-br.soultv.com.br/tvafolha/tvafolha/playlist.m3u8",
       "status": "inativo",
       "motivo": "HTTP 404, conteúdo não reconhecido como HLS"
     },
@@ -93,24 +93,24 @@
       "motivo": "HTTP 403, conteúdo não reconhecido como HLS"
     },
     {
+      "name": "Tv Adorar",
+      "url": "https://cdn-tiva-isaocorp-cloudecast-com.soultv.com.br/tvadorar/index.m3u8",
+      "status": "inativo",
+      "motivo": "HTTP 404, conteúdo não reconhecido como HLS"
+    },
+    {
+      "name": "Astral TV",
+      "url": "https://cdn-tiva-maystreaming-cloudecast-com.soultv.com.br/astraltv/index.m3u8",
+      "status": "inativo",
+      "motivo": "HTTP 404, conteúdo não reconhecido como HLS"
+    },
+    {
       "name": "Hip Hop Vai Além TV",
       "url": "https://stmv4.voxtvhd.com.br/carlosdavi6787/carlosdavi6787/playlist.m3u8",
       "status": "inativo",
       "motivo": "HTTP 403, conteúdo não reconhecido como HLS"
-    },
-    {
-      "name": "TV Sonata",
-      "url": "https://play.tvsonata.com.br/LiveApp/streams/tvsonata.m3u8",
-      "status": "inativo",
-      "motivo": "ConnectTimeout: HTTPSConnectionPool(host='play.tvsonata.com.br', port=443): Max retries exceeded with url: /LiveApp/streams/tvsonata.m3u8 (Caused by ConnectTimeoutError(<HTTPSConnection(host='play.tvsonata.com.br', port=443) at 0x77f4e5528920>, 'Connection to play.tvsonata.com.br timed out. (connect timeout=12)'))"
-    },
-    {
-      "name": "Veza TV",
-      "url": "https://vezatv.cdn.cportal.com.br/live/stream.m3u8",
-      "status": "inativo",
-      "motivo": "ConnectionError: HTTPSConnectionPool(host='vezatv.cdn.cportal.com.br', port=443): Max retries exceeded with url: /live/stream.m3u8 (Caused by NewConnectionError(\"HTTPSConnection(host='vezatv.cdn.cportal.com.br', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
     }
   ],
-  "atualizado_em": "2026-12-16T16:41:32Z",
-  "duracao_segundos": 13.94
+  "atualizado_em": "2026-12-16T23:45:09Z",
+  "duracao_segundos": 4.44
 }
