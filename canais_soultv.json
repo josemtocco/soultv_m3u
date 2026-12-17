@@ -143,17 +143,6 @@
     "teste": "HTTP 206"
   },
   {
-    "id": "105",
-    "name": "TV Sonata",
-    "logo": "https://stsoultvbrs.blob.core.windows.net/media/brand/logo-tvsonata.png",
-    "url": "https://play.tvsonata.com.br/LiveApp/streams/tvsonata.m3u8",
-    "categories": [
-      "Entretenimento"
-    ],
-    "status": "ativo",
-    "teste": "HTTP 206"
-  },
-  {
     "id": "266",
     "name": "Atitude New",
     "logo": "https://stsoultvbrs.blob.core.windows.net/media/brand/tv_atitude_logo_100x100.png",
@@ -420,6 +409,28 @@
     ],
     "status": "ativo",
     "teste": "HTTP 206"
+  },
+  {
+    "id": "258",
+    "name": "Hip Hop Vai Além TV",
+    "logo": "https://stsoultvbrs.blob.core.windows.net/media/brand/02_-_100x100_Logotipo.png",
+    "url": "https://stmv4.voxtvhd.com.br/carlosdavi6787/carlosdavi6787/playlist.m3u8",
+    "categories": [
+      "Música"
+    ],
+    "status": "ativo",
+    "teste": "HTTP 206"
+  },
+  {
+    "id": "87",
+    "name": "TV A Folha",
+    "logo": "https://stsoultvbrs.blob.core.windows.net/media/brand/logo-tvfolha_reduz.png",
+    "url": "https://cdn-tiva-video01-logicahost-com-br.soultv.com.br/tvafolha/tvafolha/playlist.m3u8",
+    "categories": [
+      "Música"
+    ],
+    "status": "ativo",
+    "teste": "HTTP 200"
   },
   {
     "id": "61",
@@ -693,6 +704,17 @@
     "url": "https://cdn-tiva-br5093-streamingdevideo-com-br.soultv.com.br/tvv/tvv/playlist.m3u8",
     "categories": [
       "Regionais"
+    ],
+    "status": "ativo",
+    "teste": "HTTP 206"
+  },
+  {
+    "id": "236",
+    "name": "Tv Adorar",
+    "logo": "https://stsoultvbrs.blob.core.windows.net/media/brand/Logo_Adorar_100x100.png",
+    "url": "https://cdn-tiva-isaocorp-cloudecast-com.soultv.com.br/tvadorar/index.m3u8",
+    "categories": [
+      "Religioso"
     ],
     "status": "ativo",
     "teste": "HTTP 206"

@@ -3,8 +3,8 @@
   "fonte": "https://www.soultv.com.br/",
   "api": "https://cms.soultv.com.br/v1/brand?country=BR&language=pt&platform=web",
   "total_api": 77,
-  "total_ativos": 72,
-  "total_removidos_teste": 5,
+  "total_ativos": 74,
+  "total_removidos_teste": 3,
   "canais_ativos": [
     "Canal do Boi",
     "TV Folha do Campo",
@@ -19,7 +19,6 @@
     "TV Clube",
     "TV CNB",
     "Tv Estilo",
-    "TV Sonata",
     "Atitude New",
     "CANAL START",
     "RS SPORTS",
@@ -44,6 +43,8 @@
     "TV Marcheti",
     "VRT Channel",
     "WTV Brasil",
+    "Hip Hop Vai Além TV",
+    "TV A Folha",
     "Tv Grande Natal HDTV",
     "Pet Lovers TV",
     "TV + Pet",
@@ -69,6 +70,7 @@
     "Tv Nova Nordeste",
     "TV PAMPA",
     "TV Votorantim",
+    "Tv Adorar",
     "Adesso TV",
     "Canal 25",
     "DM Kids TV",
@@ -81,8 +83,8 @@
   ],
   "falhas": [
     {
-      "name": "TV A Folha",
-      "url": "https://cdn-tiva-video01-logicahost-com-br.soultv.com.br/tvafolha/tvafolha/playlist.m3u8",
+      "name": "Astral TV",
+      "url": "https://cdn-tiva-maystreaming-cloudecast-com.soultv.com.br/astraltv/index.m3u8",
       "status": "inativo",
       "motivo": "HTTP 404, conteúdo não reconhecido como HLS"
     },
@@ -93,24 +95,12 @@
       "motivo": "HTTP 403, conteúdo não reconhecido como HLS"
     },
     {
-      "name": "Tv Adorar",
-      "url": "https://cdn-tiva-isaocorp-cloudecast-com.soultv.com.br/tvadorar/index.m3u8",
+      "name": "TV Sonata",
+      "url": "https://play.tvsonata.com.br/LiveApp/streams/tvsonata.m3u8",
       "status": "inativo",
-      "motivo": "HTTP 404, conteúdo não reconhecido como HLS"
-    },
-    {
-      "name": "Astral TV",
-      "url": "https://cdn-tiva-maystreaming-cloudecast-com.soultv.com.br/astraltv/index.m3u8",
-      "status": "inativo",
-      "motivo": "HTTP 404, conteúdo não reconhecido como HLS"
-    },
-    {
-      "name": "Hip Hop Vai Além TV",
-      "url": "https://stmv4.voxtvhd.com.br/carlosdavi6787/carlosdavi6787/playlist.m3u8",
-      "status": "inativo",
-      "motivo": "HTTP 403, conteúdo não reconhecido como HLS"
+      "motivo": "ConnectTimeout: HTTPSConnectionPool(host='play.tvsonata.com.br', port=443): Max retries exceeded with url: /LiveApp/streams/tvsonata.m3u8 (Caused by ConnectTimeoutError(<HTTPSConnection(host='play.tvsonata.com.br', port=443) at 0x74696d730b00>, 'Connection to play.tvsonata.com.br timed out. (connect timeout=12)'))"
     }
   ],
-  "atualizado_em": "2026-12-16T23:45:09Z",
-  "duracao_segundos": 4.44
+  "atualizado_em": "2026-12-17T04:38:54Z",
+  "duracao_segundos": 12.98
 }
