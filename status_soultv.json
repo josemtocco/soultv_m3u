@@ -11,7 +11,6 @@
     "Tv História",
     "Veza TV",
     "Viva e Eduque",
-    "AWTV",
     "Q Tal Channel",
     "Rede Brasil",
     "Rede QDM",
@@ -44,6 +43,7 @@
     "TV Marcheti",
     "VRT Channel",
     "WTV Brasil",
+    "TV A Folha",
     "Tv Grande Natal HDTV",
     "Pet Lovers TV",
     "TV + Pet",
@@ -81,10 +81,10 @@
   ],
   "falhas": [
     {
-      "name": "TV A Folha",
-      "url": "https://cdn-tiva-video01-logicahost-com-br.soultv.com.br/tvafolha/tvafolha/playlist.m3u8",
+      "name": "AWTV",
+      "url": "https://awtv.nuvemplay.live/hls/stream.m3u8",
       "status": "inativo",
-      "motivo": "HTTP 404, conteúdo não reconhecido como HLS"
+      "motivo": "HTTP 500, conteúdo não reconhecido como HLS"
     },
     {
       "name": "Tv Adorar",
@@ -111,6 +111,6 @@
       "motivo": "HTTP 404, conteúdo não reconhecido como HLS"
     }
   ],
-  "atualizado_em": "2026-12-18T03:55:08Z",
-  "duracao_segundos": 11.95
+  "atualizado_em": "2026-12-18T11:58:30Z",
+  "duracao_segundos": 13.1
 }
