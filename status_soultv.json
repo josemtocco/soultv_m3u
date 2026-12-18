@@ -3,8 +3,8 @@
   "fonte": "https://www.soultv.com.br/",
   "api": "https://cms.soultv.com.br/v1/brand?country=BR&language=pt&platform=web",
   "total_api": 77,
-  "total_ativos": 71,
-  "total_removidos_teste": 6,
+  "total_ativos": 72,
+  "total_removidos_teste": 5,
   "canais_ativos": [
     "Canal do Boi",
     "TV Folha do Campo",
@@ -19,6 +19,7 @@
     "TV Clube",
     "TV CNB",
     "Tv Estilo",
+    "TV Sonata",
     "Atitude New",
     "CANAL START",
     "RS SPORTS",
@@ -108,14 +109,8 @@
       "url": "https://cdn-tiva-maystreaming-cloudecast-com.soultv.com.br/astraltv/index.m3u8",
       "status": "inativo",
       "motivo": "HTTP 404, conteúdo não reconhecido como HLS"
-    },
-    {
-      "name": "TV Sonata",
-      "url": "https://play.tvsonata.com.br/LiveApp/streams/tvsonata.m3u8",
-      "status": "inativo",
-      "motivo": "ConnectTimeout: HTTPSConnectionPool(host='play.tvsonata.com.br', port=443): Max retries exceeded with url: /LiveApp/streams/tvsonata.m3u8 (Caused by ConnectTimeoutError(<HTTPSConnection(host='play.tvsonata.com.br', port=443) at 0x7f9c600346b0>, 'Connection to play.tvsonata.com.br timed out. (connect timeout=12)'))"
     }
   ],
-  "atualizado_em": "2026-12-17T21:46:34Z",
-  "duracao_segundos": 12.73
+  "atualizado_em": "2026-12-18T03:55:08Z",
+  "duracao_segundos": 11.95
 }
