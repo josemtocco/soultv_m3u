@@ -55,6 +55,17 @@
     "teste": "HTTP 200"
   },
   {
+    "id": "149",
+    "name": "AWTV",
+    "logo": "https://stsoultvbrs.blob.core.windows.net/media/brand/LOGO_AWTV_SOULTV_AMARELO_reduz.png",
+    "url": "https://awtv.nuvemplay.live/hls/stream.m3u8",
+    "categories": [
+      "Entretenimento"
+    ],
+    "status": "ativo",
+    "teste": "HTTP 206"
+  },
+  {
     "id": "110",
     "name": "Q Tal Channel",
     "logo": "https://stsoultvbrs.blob.core.windows.net/media/brand/QTAL_channel_logo_REDUZIDO.png",
@@ -693,6 +704,28 @@
     "url": "https://cdn-tiva-br5093-streamingdevideo-com-br.soultv.com.br/tvv/tvv/playlist.m3u8",
     "categories": [
       "Regionais"
+    ],
+    "status": "ativo",
+    "teste": "HTTP 206"
+  },
+  {
+    "id": "137",
+    "name": "Astral TV",
+    "logo": "https://stsoultvbrs.blob.core.windows.net/media/brand/Logoclaro_100X100px.png",
+    "url": "https://cdn-tiva-maystreaming-cloudecast-com.soultv.com.br/astraltv/index.m3u8",
+    "categories": [
+      "Religioso"
+    ],
+    "status": "ativo",
+    "teste": "HTTP 206"
+  },
+  {
+    "id": "236",
+    "name": "Tv Adorar",
+    "logo": "https://stsoultvbrs.blob.core.windows.net/media/brand/Logo_Adorar_100x100.png",
+    "url": "https://cdn-tiva-isaocorp-cloudecast-com.soultv.com.br/tvadorar/index.m3u8",
+    "categories": [
+      "Religioso"
     ],
     "status": "ativo",
     "teste": "HTTP 206"

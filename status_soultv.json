@@ -3,14 +3,15 @@
   "fonte": "https://www.soultv.com.br/",
   "api": "https://cms.soultv.com.br/v1/brand?country=BR&language=pt&platform=web",
   "total_api": 77,
-  "total_ativos": 72,
-  "total_removidos_teste": 5,
+  "total_ativos": 75,
+  "total_removidos_teste": 2,
   "canais_ativos": [
     "Canal do Boi",
     "TV Folha do Campo",
     "Tv História",
     "Veza TV",
     "Viva e Eduque",
+    "AWTV",
     "Q Tal Channel",
     "Rede Brasil",
     "Rede QDM",
@@ -69,6 +70,8 @@
     "Tv Nova Nordeste",
     "TV PAMPA",
     "TV Votorantim",
+    "Astral TV",
+    "Tv Adorar",
     "Adesso TV",
     "Canal 25",
     "DM Kids TV",
@@ -81,18 +84,6 @@
   ],
   "falhas": [
     {
-      "name": "AWTV",
-      "url": "https://awtv.nuvemplay.live/hls/stream.m3u8",
-      "status": "inativo",
-      "motivo": "HTTP 500, conteúdo não reconhecido como HLS"
-    },
-    {
-      "name": "Tv Adorar",
-      "url": "https://cdn-tiva-isaocorp-cloudecast-com.soultv.com.br/tvadorar/index.m3u8",
-      "status": "inativo",
-      "motivo": "HTTP 404, conteúdo não reconhecido como HLS"
-    },
-    {
       "name": "SescTV",
       "url": "https://hqf6tcxuhk.singularcdn.net.br/live/0195ede1-c23c-7078-8f2a-25f982a9fc91/playlist.m3u8",
       "status": "inativo",
@@ -103,14 +94,8 @@
       "url": "https://stmv4.voxtvhd.com.br/carlosdavi6787/carlosdavi6787/playlist.m3u8",
       "status": "inativo",
       "motivo": "HTTP 403, conteúdo não reconhecido como HLS"
-    },
-    {
-      "name": "Astral TV",
-      "url": "https://cdn-tiva-maystreaming-cloudecast-com.soultv.com.br/astraltv/index.m3u8",
-      "status": "inativo",
-      "motivo": "HTTP 404, conteúdo não reconhecido como HLS"
     }
   ],
-  "atualizado_em": "2026-12-18T11:58:30Z",
-  "duracao_segundos": 13.1
+  "atualizado_em": "2026-12-18T17:35:02Z",
+  "duracao_segundos": 3.6
 }
