@@ -3,8 +3,8 @@
   "fonte": "https://www.soultv.com.br/",
   "api": "https://cms.soultv.com.br/v1/brand?country=BR&language=pt&platform=web",
   "total_api": 77,
-  "total_ativos": 73,
-  "total_removidos_teste": 4,
+  "total_ativos": 74,
+  "total_removidos_teste": 3,
   "canais_ativos": [
     "Canal do Boi",
     "TV Folha do Campo",
@@ -13,6 +13,7 @@
     "Viva e Eduque",
     "AWTV",
     "Q Tal Channel",
+    "Rede Brasil",
     "Rede QDM",
     "Séries Classic",
     "TV Clube",
@@ -88,12 +89,6 @@
       "motivo": "HTTP 403, conteúdo não reconhecido como HLS"
     },
     {
-      "name": "Rede Brasil",
-      "url": "https://cdn-tiva-video09-logicahost-com-br.soultv.com.br/redebrasiloficial/redebrasiloficial/playlist.m3u8",
-      "status": "inativo",
-      "motivo": "HTTP 404, conteúdo não reconhecido como HLS"
-    },
-    {
       "name": "Hip Hop Vai Além TV",
       "url": "https://stmv4.voxtvhd.com.br/carlosdavi6787/carlosdavi6787/playlist.m3u8",
       "status": "inativo",
@@ -106,6 +101,6 @@
       "motivo": "HTTP 404, conteúdo não reconhecido como HLS"
     }
   ],
-  "atualizado_em": "2026-12-19T16:30:33Z",
-  "duracao_segundos": 12.21
+  "atualizado_em": "2026-12-19T20:52:20Z",
+  "duracao_segundos": 7.7
 }

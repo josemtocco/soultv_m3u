@@ -77,6 +77,17 @@
     "teste": "HTTP 206"
   },
   {
+    "id": "245",
+    "name": "Rede Brasil",
+    "logo": "https://stsoultvbrs.blob.core.windows.net/media/brand/rede_brasil_MARCA_100x100.png",
+    "url": "https://cdn-tiva-video09-logicahost-com-br.soultv.com.br/redebrasiloficial/redebrasiloficial/playlist.m3u8",
+    "categories": [
+      "Entretenimento"
+    ],
+    "status": "ativo",
+    "teste": "HTTP 200"
+  },
+  {
     "id": "111",
     "name": "Rede QDM",
     "logo": "https://stsoultvbrs.blob.core.windows.net/media/brand/Logo_QDM_reduzido.png",
