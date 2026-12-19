@@ -19,6 +19,7 @@
     "TV Clube",
     "TV CNB",
     "Tv Estilo",
+    "TV Sonata",
     "Atitude New",
     "CANAL START",
     "RS SPORTS",
@@ -43,7 +44,6 @@
     "TV Marcheti",
     "VRT Channel",
     "WTV Brasil",
-    "TV A Folha",
     "Tv Grande Natal HDTV",
     "Pet Lovers TV",
     "TV + Pet",
@@ -83,6 +83,12 @@
   ],
   "falhas": [
     {
+      "name": "TV A Folha",
+      "url": "https://cdn-tiva-video01-logicahost-com-br.soultv.com.br/tvafolha/tvafolha/playlist.m3u8",
+      "status": "inativo",
+      "motivo": "HTTP 404, conteúdo não reconhecido como HLS"
+    },
+    {
       "name": "SescTV",
       "url": "https://hqf6tcxuhk.singularcdn.net.br/live/0195ede1-c23c-7078-8f2a-25f982a9fc91/playlist.m3u8",
       "status": "inativo",
@@ -93,14 +99,8 @@
       "url": "https://stmv4.voxtvhd.com.br/carlosdavi6787/carlosdavi6787/playlist.m3u8",
       "status": "inativo",
       "motivo": "HTTP 403, conteúdo não reconhecido como HLS"
-    },
-    {
-      "name": "TV Sonata",
-      "url": "https://play.tvsonata.com.br/LiveApp/streams/tvsonata.m3u8",
-      "status": "inativo",
-      "motivo": "ConnectTimeout: HTTPSConnectionPool(host='play.tvsonata.com.br', port=443): Max retries exceeded with url: /LiveApp/streams/tvsonata.m3u8 (Caused by ConnectTimeoutError(<HTTPSConnection(host='play.tvsonata.com.br', port=443) at 0x7f78057dca10>, 'Connection to play.tvsonata.com.br timed out. (connect timeout=12)'))"
     }
   ],
-  "atualizado_em": "2026-12-18T21:35:37Z",
-  "duracao_segundos": 12.75
+  "atualizado_em": "2026-12-19T03:51:00Z",
+  "duracao_segundos": 7.23
 }
