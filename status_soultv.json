@@ -28,7 +28,6 @@
     "ISTV",
     "Play TV",
     "TV DA QUEBRADA",
-    "Vivax",
     "Bem Melhor",
     "Assim é Portugal",
     "CNB American TV",
@@ -44,6 +43,7 @@
     "TV Marcheti",
     "VRT Channel",
     "WTV Brasil",
+    "TV A Folha",
     "Tv Grande Natal HDTV",
     "Pet Lovers TV",
     "TV + Pet",
@@ -83,10 +83,10 @@
   ],
   "falhas": [
     {
-      "name": "TV A Folha",
-      "url": "https://cdn-tiva-video01-logicahost-com-br.soultv.com.br/tvafolha/tvafolha/playlist.m3u8",
+      "name": "Vivax",
+      "url": "https://cdn-tiva-video11-logicahost-com-br.soultv.com.br/redevivaxtv/redevivaxtv/playlist.m3u8",
       "status": "inativo",
-      "motivo": "HTTP 404, conteúdo não reconhecido como HLS"
+      "motivo": "HTTP 503, conteúdo não reconhecido como HLS"
     },
     {
       "name": "SescTV",
@@ -101,6 +101,6 @@
       "motivo": "HTTP 403, conteúdo não reconhecido como HLS"
     }
   ],
-  "atualizado_em": "2026-12-19T03:51:00Z",
-  "duracao_segundos": 7.23
+  "atualizado_em": "2026-12-19T11:29:09Z",
+  "duracao_segundos": 7.44
 }
