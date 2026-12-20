@@ -3,8 +3,8 @@
   "fonte": "https://www.soultv.com.br/",
   "api": "https://cms.soultv.com.br/v1/brand?country=BR&language=pt&platform=web",
   "total_api": 77,
-  "total_ativos": 74,
-  "total_removidos_teste": 3,
+  "total_ativos": 73,
+  "total_removidos_teste": 4,
   "canais_ativos": [
     "Canal do Boi",
     "TV Folha do Campo",
@@ -28,7 +28,6 @@
     "ISTV",
     "Play TV",
     "TV DA QUEBRADA",
-    "Vivax",
     "Bem Melhor",
     "Assim é Portugal",
     "CNB American TV",
@@ -83,6 +82,12 @@
   ],
   "falhas": [
     {
+      "name": "Vivax",
+      "url": "https://cdn-tiva-video11-logicahost-com-br.soultv.com.br/redevivaxtv/redevivaxtv/playlist.m3u8",
+      "status": "inativo",
+      "motivo": "HTTP 503, conteúdo não reconhecido como HLS"
+    },
+    {
       "name": "Tv Grande Natal HDTV",
       "url": "https://cdn-tiva-tvgrandenatalhdtv-duckdns-org.soultv.com.br/hls/live.m3u8",
       "status": "inativo",
@@ -101,6 +106,6 @@
       "motivo": "HTTP 403, conteúdo não reconhecido como HLS"
     }
   ],
-  "atualizado_em": "2026-12-20T11:38:04Z",
-  "duracao_segundos": 11.65
+  "atualizado_em": "2026-12-20T16:49:08Z",
+  "duracao_segundos": 2.46
 }
