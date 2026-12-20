@@ -3,8 +3,8 @@
   "fonte": "https://www.soultv.com.br/",
   "api": "https://cms.soultv.com.br/v1/brand?country=BR&language=pt&platform=web",
   "total_api": 77,
-  "total_ativos": 73,
-  "total_removidos_teste": 4,
+  "total_ativos": 76,
+  "total_removidos_teste": 1,
   "canais_ativos": [
     "Canal do Boi",
     "TV Folha do Campo",
@@ -28,6 +28,7 @@
     "ISTV",
     "Play TV",
     "TV DA QUEBRADA",
+    "Vivax",
     "Bem Melhor",
     "Assim é Portugal",
     "CNB American TV",
@@ -43,7 +44,9 @@
     "TV Marcheti",
     "VRT Channel",
     "WTV Brasil",
+    "Hip Hop Vai Além TV",
     "TV A Folha",
+    "Tv Grande Natal HDTV",
     "Pet Lovers TV",
     "TV + Pet",
     "40 gtv",
@@ -82,30 +85,12 @@
   ],
   "falhas": [
     {
-      "name": "Vivax",
-      "url": "https://cdn-tiva-video11-logicahost-com-br.soultv.com.br/redevivaxtv/redevivaxtv/playlist.m3u8",
-      "status": "inativo",
-      "motivo": "HTTP 503, conteúdo não reconhecido como HLS"
-    },
-    {
-      "name": "Tv Grande Natal HDTV",
-      "url": "https://cdn-tiva-tvgrandenatalhdtv-duckdns-org.soultv.com.br/hls/live.m3u8",
-      "status": "inativo",
-      "motivo": "HTTP 404, conteúdo não reconhecido como HLS"
-    },
-    {
       "name": "SescTV",
       "url": "https://hqf6tcxuhk.singularcdn.net.br/live/0195ede1-c23c-7078-8f2a-25f982a9fc91/playlist.m3u8",
       "status": "inativo",
       "motivo": "HTTP 403, conteúdo não reconhecido como HLS"
-    },
-    {
-      "name": "Hip Hop Vai Além TV",
-      "url": "https://stmv4.voxtvhd.com.br/carlosdavi6787/carlosdavi6787/playlist.m3u8",
-      "status": "inativo",
-      "motivo": "HTTP 403, conteúdo não reconhecido como HLS"
     }
   ],
-  "atualizado_em": "2026-12-20T16:49:08Z",
-  "duracao_segundos": 2.46
+  "atualizado_em": "2026-12-20T21:04:57Z",
+  "duracao_segundos": 7.08
 }
