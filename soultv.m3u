@@ -40,6 +40,9 @@ https://cdn-tiva-5cf4a2c2512a2-streamlock-net.soultv.com.br/tvcnb/tvcnb/playlist
 #EXTINF:-1 tvg-id="90" tvg-name="Tv Estilo" tvg-logo="https://stsoultvbrs.blob.core.windows.net/media/brand/Logo_TV_Estilo_png.png" group-title="Entretenimento",Tv Estilo
 https://cdn-tiva-stmv8-samcast-com-br.soultv.com.br/tvestilo/tvestilo/playlist.m3u8
 
+#EXTINF:-1 tvg-id="105" tvg-name="TV Sonata" tvg-logo="https://stsoultvbrs.blob.core.windows.net/media/brand/logo-tvsonata.png" group-title="Entretenimento",TV Sonata
+https://play.tvsonata.com.br/LiveApp/streams/tvsonata.m3u8
+
 #EXTINF:-1 tvg-id="266" tvg-name="Atitude New" tvg-logo="https://stsoultvbrs.blob.core.windows.net/media/brand/tv_atitude_logo_100x100.png" group-title="Esportes / Games",Atitude New
 https://cdn-tiva-stmv1-transmissaodigital-com.soultv.com.br/tvatitudenew/tvatitudenew/playlist.m3u8
 
@@ -168,6 +171,9 @@ https://live.tvinterior.com.br/hls/stream.m3u8
 
 #EXTINF:-1 tvg-id="129" tvg-name="Tv Life America" tvg-logo="https://stsoultvbrs.blob.core.windows.net/media/brand/logo_100x100_1kkPCqI.png" group-title="Regionais",Tv Life America
 https://cdn-tiva-streaming-cloudecast-com.soultv.com.br/hls/tvlifeamerica/index.m3u8
+
+#EXTINF:-1 tvg-id="55" tvg-name="TV MAX" tvg-logo="https://stsoultvbrs.blob.core.windows.net/media/brand/tvmax-logo.png" group-title="Regionais",TV MAX
+https://cdn-tiva-video09-logicahost-com-br.soultv.com.br/tvmax/tvmax/playlist.m3u8
 
 #EXTINF:-1 tvg-id="218" tvg-name="TV Meio" tvg-logo="https://stsoultvbrs.blob.core.windows.net/media/brand/SOULTV-100x100px-.png" group-title="Regionais",TV Meio
 https://cdn-tiva-maystreaming-cloudecast-com.soultv.com.br/redemeio/index.m3u8

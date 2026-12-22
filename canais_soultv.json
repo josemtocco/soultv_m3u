@@ -143,6 +143,17 @@
     "teste": "HTTP 206"
   },
   {
+    "id": "105",
+    "name": "TV Sonata",
+    "logo": "https://stsoultvbrs.blob.core.windows.net/media/brand/logo-tvsonata.png",
+    "url": "https://play.tvsonata.com.br/LiveApp/streams/tvsonata.m3u8",
+    "categories": [
+      "Entretenimento"
+    ],
+    "status": "ativo",
+    "teste": "HTTP 206"
+  },
+  {
     "id": "266",
     "name": "Atitude New",
     "logo": "https://stsoultvbrs.blob.core.windows.net/media/brand/tv_atitude_logo_100x100.png",
@@ -618,6 +629,18 @@
     ],
     "status": "ativo",
     "teste": "HTTP 206"
+  },
+  {
+    "id": "55",
+    "name": "TV MAX",
+    "logo": "https://stsoultvbrs.blob.core.windows.net/media/brand/tvmax-logo.png",
+    "url": "https://cdn-tiva-video09-logicahost-com-br.soultv.com.br/tvmax/tvmax/playlist.m3u8",
+    "categories": [
+      "Regionais",
+      "Variedades"
+    ],
+    "status": "ativo",
+    "teste": "HTTP 200"
   },
   {
     "id": "218",

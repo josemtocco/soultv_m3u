@@ -3,8 +3,8 @@
   "fonte": "https://www.soultv.com.br/",
   "api": "https://cms.soultv.com.br/v1/brand?country=BR&language=pt&platform=web",
   "total_api": 77,
-  "total_ativos": 73,
-  "total_removidos_teste": 4,
+  "total_ativos": 75,
+  "total_removidos_teste": 2,
   "canais_ativos": [
     "Canal do Boi",
     "TV Folha do Campo",
@@ -19,6 +19,7 @@
     "TV Clube",
     "TV CNB",
     "Tv Estilo",
+    "TV Sonata",
     "Atitude New",
     "CANAL START",
     "RS SPORTS",
@@ -62,6 +63,7 @@
     "TV Diário do Sertão",
     "TV IN",
     "Tv Life America",
+    "TV MAX",
     "TV Meio",
     "Tv Mogiana",
     "Tv Nordestina",
@@ -82,12 +84,6 @@
   ],
   "falhas": [
     {
-      "name": "TV MAX",
-      "url": "https://cdn-tiva-video09-logicahost-com-br.soultv.com.br/tvmax/tvmax/playlist.m3u8",
-      "status": "inativo",
-      "motivo": "HTTP 404, conteúdo não reconhecido como HLS"
-    },
-    {
       "name": "SescTV",
       "url": "https://hqf6tcxuhk.singularcdn.net.br/live/0195ede1-c23c-7078-8f2a-25f982a9fc91/playlist.m3u8",
       "status": "inativo",
@@ -98,14 +94,8 @@
       "url": "https://stmv4.voxtvhd.com.br/carlosdavi6787/carlosdavi6787/playlist.m3u8",
       "status": "inativo",
       "motivo": "HTTP 403, conteúdo não reconhecido como HLS"
-    },
-    {
-      "name": "TV Sonata",
-      "url": "https://play.tvsonata.com.br/LiveApp/streams/tvsonata.m3u8",
-      "status": "inativo",
-      "motivo": "ConnectTimeout: HTTPSConnectionPool(host='play.tvsonata.com.br', port=443): Max retries exceeded with url: /LiveApp/streams/tvsonata.m3u8 (Caused by ConnectTimeoutError(<HTTPSConnection(host='play.tvsonata.com.br', port=443) at 0x7f4ef4a30650>, 'Connection to play.tvsonata.com.br timed out. (connect timeout=12)'))"
     }
   ],
-  "atualizado_em": "2026-12-22T13:29:00Z",
-  "duracao_segundos": 12.75
+  "atualizado_em": "2026-12-22T22:43:56Z",
+  "duracao_segundos": 3.58
 }
