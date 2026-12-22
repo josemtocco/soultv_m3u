@@ -3,12 +3,13 @@
   "fonte": "https://www.soultv.com.br/",
   "api": "https://cms.soultv.com.br/v1/brand?country=BR&language=pt&platform=web",
   "total_api": 77,
-  "total_ativos": 72,
-  "total_removidos_teste": 5,
+  "total_ativos": 73,
+  "total_removidos_teste": 4,
   "canais_ativos": [
     "Canal do Boi",
     "TV Folha do Campo",
     "Tv História",
+    "Veza TV",
     "Viva e Eduque",
     "AWTV",
     "Q Tal Channel",
@@ -42,6 +43,7 @@
     "TV Marcheti",
     "VRT Channel",
     "WTV Brasil",
+    "TV A Folha",
     "Tv Grande Natal HDTV",
     "Pet Lovers TV",
     "TV + Pet",
@@ -60,7 +62,6 @@
     "TV Diário do Sertão",
     "TV IN",
     "Tv Life America",
-    "TV MAX",
     "TV Meio",
     "Tv Mogiana",
     "Tv Nordestina",
@@ -81,8 +82,8 @@
   ],
   "falhas": [
     {
-      "name": "TV A Folha",
-      "url": "https://cdn-tiva-video01-logicahost-com-br.soultv.com.br/tvafolha/tvafolha/playlist.m3u8",
+      "name": "TV MAX",
+      "url": "https://cdn-tiva-video09-logicahost-com-br.soultv.com.br/tvmax/tvmax/playlist.m3u8",
       "status": "inativo",
       "motivo": "HTTP 404, conteúdo não reconhecido como HLS"
     },
@@ -102,15 +103,9 @@
       "name": "TV Sonata",
       "url": "https://play.tvsonata.com.br/LiveApp/streams/tvsonata.m3u8",
       "status": "inativo",
-      "motivo": "ConnectTimeout: HTTPSConnectionPool(host='play.tvsonata.com.br', port=443): Max retries exceeded with url: /LiveApp/streams/tvsonata.m3u8 (Caused by ConnectTimeoutError(<HTTPSConnection(host='play.tvsonata.com.br', port=443) at 0x7f5cd37d8920>, 'Connection to play.tvsonata.com.br timed out. (connect timeout=12)'))"
-    },
-    {
-      "name": "Veza TV",
-      "url": "https://vezatv.cdn.cportal.com.br/live/stream.m3u8",
-      "status": "inativo",
-      "motivo": "ConnectionError: HTTPSConnectionPool(host='vezatv.cdn.cportal.com.br', port=443): Max retries exceeded with url: /live/stream.m3u8 (Caused by NewConnectionError(\"HTTPSConnection(host='vezatv.cdn.cportal.com.br', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
+      "motivo": "ConnectTimeout: HTTPSConnectionPool(host='play.tvsonata.com.br', port=443): Max retries exceeded with url: /LiveApp/streams/tvsonata.m3u8 (Caused by ConnectTimeoutError(<HTTPSConnection(host='play.tvsonata.com.br', port=443) at 0x7f4ef4a30650>, 'Connection to play.tvsonata.com.br timed out. (connect timeout=12)'))"
     }
   ],
-  "atualizado_em": "2026-12-22T00:02:50Z",
-  "duracao_segundos": 14.49
+  "atualizado_em": "2026-12-22T13:29:00Z",
+  "duracao_segundos": 12.75
 }
