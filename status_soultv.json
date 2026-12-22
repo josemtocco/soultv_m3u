@@ -3,13 +3,12 @@
   "fonte": "https://www.soultv.com.br/",
   "api": "https://cms.soultv.com.br/v1/brand?country=BR&language=pt&platform=web",
   "total_api": 77,
-  "total_ativos": 75,
-  "total_removidos_teste": 2,
+  "total_ativos": 72,
+  "total_removidos_teste": 5,
   "canais_ativos": [
     "Canal do Boi",
     "TV Folha do Campo",
     "Tv História",
-    "Veza TV",
     "Viva e Eduque",
     "AWTV",
     "Q Tal Channel",
@@ -19,7 +18,6 @@
     "TV Clube",
     "TV CNB",
     "Tv Estilo",
-    "TV Sonata",
     "Atitude New",
     "CANAL START",
     "RS SPORTS",
@@ -44,7 +42,6 @@
     "TV Marcheti",
     "VRT Channel",
     "WTV Brasil",
-    "TV A Folha",
     "Tv Grande Natal HDTV",
     "Pet Lovers TV",
     "TV + Pet",
@@ -84,6 +81,12 @@
   ],
   "falhas": [
     {
+      "name": "TV A Folha",
+      "url": "https://cdn-tiva-video01-logicahost-com-br.soultv.com.br/tvafolha/tvafolha/playlist.m3u8",
+      "status": "inativo",
+      "motivo": "HTTP 404, conteúdo não reconhecido como HLS"
+    },
+    {
       "name": "SescTV",
       "url": "https://hqf6tcxuhk.singularcdn.net.br/live/0195ede1-c23c-7078-8f2a-25f982a9fc91/playlist.m3u8",
       "status": "inativo",
@@ -94,8 +97,20 @@
       "url": "https://stmv4.voxtvhd.com.br/carlosdavi6787/carlosdavi6787/playlist.m3u8",
       "status": "inativo",
       "motivo": "HTTP 403, conteúdo não reconhecido como HLS"
+    },
+    {
+      "name": "TV Sonata",
+      "url": "https://play.tvsonata.com.br/LiveApp/streams/tvsonata.m3u8",
+      "status": "inativo",
+      "motivo": "ConnectTimeout: HTTPSConnectionPool(host='play.tvsonata.com.br', port=443): Max retries exceeded with url: /LiveApp/streams/tvsonata.m3u8 (Caused by ConnectTimeoutError(<HTTPSConnection(host='play.tvsonata.com.br', port=443) at 0x7f5cd37d8920>, 'Connection to play.tvsonata.com.br timed out. (connect timeout=12)'))"
+    },
+    {
+      "name": "Veza TV",
+      "url": "https://vezatv.cdn.cportal.com.br/live/stream.m3u8",
+      "status": "inativo",
+      "motivo": "ConnectionError: HTTPSConnectionPool(host='vezatv.cdn.cportal.com.br', port=443): Max retries exceeded with url: /live/stream.m3u8 (Caused by NewConnectionError(\"HTTPSConnection(host='vezatv.cdn.cportal.com.br', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
     }
   ],
-  "atualizado_em": "2026-12-21T14:13:18Z",
-  "duracao_segundos": 6.51
+  "atualizado_em": "2026-12-22T00:02:50Z",
+  "duracao_segundos": 14.49
 }
