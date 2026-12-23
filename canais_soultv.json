@@ -221,6 +221,17 @@
     "teste": "HTTP 200"
   },
   {
+    "id": "349",
+    "name": "NOVA QTV",
+    "logo": "https://stsoultvbrs.blob.core.windows.net/media/brand/nova.png",
+    "url": "https://stmv7.samcast.com.br/armando4403/armando4403/playlist.m3u8",
+    "categories": [
+      "Filmes / Séries"
+    ],
+    "status": "ativo",
+    "teste": "HTTP 206"
+  },
+  {
     "id": "233",
     "name": "Play TV",
     "logo": "https://stsoultvbrs.blob.core.windows.net/media/brand/logotipo_100x100_no_formato.png",

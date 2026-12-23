@@ -2,8 +2,8 @@
   "ok": true,
   "fonte": "https://www.soultv.com.br/",
   "api": "https://cms.soultv.com.br/v1/brand?country=BR&language=pt&platform=web",
-  "total_api": 77,
-  "total_ativos": 75,
+  "total_api": 78,
+  "total_ativos": 76,
   "total_removidos_teste": 2,
   "canais_ativos": [
     "Canal do Boi",
@@ -26,6 +26,7 @@
     "RS SPORTS 2",
     "RS SPORTS 3",
     "ISTV",
+    "NOVA QTV",
     "Play TV",
     "TV DA QUEBRADA",
     "Vivax",
@@ -96,6 +97,6 @@
       "motivo": "HTTP 403, conteúdo não reconhecido como HLS"
     }
   ],
-  "atualizado_em": "2026-12-23T13:05:29Z",
-  "duracao_segundos": 3.03
+  "atualizado_em": "2026-12-23T22:33:53Z",
+  "duracao_segundos": 5.61
 }

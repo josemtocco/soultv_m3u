@@ -61,6 +61,9 @@ https://cdn-tiva-video07-logicahost-com-br.soultv.com.br/rssports03/rssports03/p
 #EXTINF:-1 tvg-id="74" tvg-name="ISTV" tvg-logo="https://stsoultvbrs.blob.core.windows.net/media/brand/logo_istv_png.png" group-title="Filmes / Séries",ISTV
 https://cdn-tiva-video10-logicahost-com-br.soultv.com.br/redeistv/redeistv/playlist.m3u8
 
+#EXTINF:-1 tvg-id="349" tvg-name="NOVA QTV" tvg-logo="https://stsoultvbrs.blob.core.windows.net/media/brand/nova.png" group-title="Filmes / Séries",NOVA QTV
+https://stmv7.samcast.com.br/armando4403/armando4403/playlist.m3u8
+
 #EXTINF:-1 tvg-id="233" tvg-name="Play TV" tvg-logo="https://stsoultvbrs.blob.core.windows.net/media/brand/logotipo_100x100_no_formato.png" group-title="Filmes / Séries",Play TV
 https://cdn-tiva-maystreaming-cloudecast-com.soultv.com.br/playtv/index.m3u8
 
