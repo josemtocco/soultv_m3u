@@ -3,13 +3,12 @@
   "fonte": "https://www.soultv.com.br/",
   "api": "https://cms.soultv.com.br/v1/brand?country=BR&language=pt&platform=web",
   "total_api": 78,
-  "total_ativos": 76,
-  "total_removidos_teste": 2,
+  "total_ativos": 74,
+  "total_removidos_teste": 4,
   "canais_ativos": [
     "Canal do Boi",
     "TV Folha do Campo",
     "Tv História",
-    "Veza TV",
     "Viva e Eduque",
     "AWTV",
     "Q Tal Channel",
@@ -19,7 +18,6 @@
     "TV Clube",
     "TV CNB",
     "Tv Estilo",
-    "TV Sonata",
     "Atitude New",
     "CANAL START",
     "RS SPORTS",
@@ -95,8 +93,20 @@
       "url": "https://stmv4.voxtvhd.com.br/carlosdavi6787/carlosdavi6787/playlist.m3u8",
       "status": "inativo",
       "motivo": "HTTP 403, conteúdo não reconhecido como HLS"
+    },
+    {
+      "name": "TV Sonata",
+      "url": "https://play.tvsonata.com.br/LiveApp/streams/tvsonata.m3u8",
+      "status": "inativo",
+      "motivo": "ConnectTimeout: HTTPSConnectionPool(host='play.tvsonata.com.br', port=443): Max retries exceeded with url: /LiveApp/streams/tvsonata.m3u8 (Caused by ConnectTimeoutError(<HTTPSConnection(host='play.tvsonata.com.br', port=443) at 0x7f55419214f0>, 'Connection to play.tvsonata.com.br timed out. (connect timeout=12)'))"
+    },
+    {
+      "name": "Veza TV",
+      "url": "https://vezatv.cdn.cportal.com.br/live/stream.m3u8",
+      "status": "inativo",
+      "motivo": "ConnectionError: HTTPSConnectionPool(host='vezatv.cdn.cportal.com.br', port=443): Max retries exceeded with url: /live/stream.m3u8 (Caused by NewConnectionError(\"HTTPSConnection(host='vezatv.cdn.cportal.com.br', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
     }
   ],
-  "atualizado_em": "2026-12-24T13:13:48Z",
-  "duracao_segundos": 7.74
+  "atualizado_em": "2026-12-24T22:29:19Z",
+  "duracao_segundos": 13.68
 }
