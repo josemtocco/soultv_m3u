@@ -3,8 +3,8 @@
   "fonte": "https://www.soultv.com.br/",
   "api": "https://cms.soultv.com.br/v1/brand?country=BR&language=pt&platform=web",
   "total_api": 78,
-  "total_ativos": 76,
-  "total_removidos_teste": 2,
+  "total_ativos": 75,
+  "total_removidos_teste": 3,
   "canais_ativos": [
     "Canal do Boi",
     "TV Folha do Campo",
@@ -19,7 +19,6 @@
     "TV Clube",
     "TV CNB",
     "Tv Estilo",
-    "TV Sonata",
     "Atitude New",
     "CANAL START",
     "RS SPORTS",
@@ -94,9 +93,15 @@
       "name": "Hip Hop Vai Além TV",
       "url": "https://stmv4.voxtvhd.com.br/carlosdavi6787/carlosdavi6787/playlist.m3u8",
       "status": "inativo",
-      "motivo": "HTTP 403, conteúdo não reconhecido como HLS"
+      "motivo": "HTTP 404, conteúdo não reconhecido como HLS"
+    },
+    {
+      "name": "TV Sonata",
+      "url": "https://play.tvsonata.com.br/LiveApp/streams/tvsonata.m3u8",
+      "status": "inativo",
+      "motivo": "ConnectTimeout: HTTPSConnectionPool(host='play.tvsonata.com.br', port=443): Max retries exceeded with url: /LiveApp/streams/tvsonata.m3u8 (Caused by ConnectTimeoutError(<HTTPSConnection(host='play.tvsonata.com.br', port=443) at 0x7f05c03d52e0>, 'Connection to play.tvsonata.com.br timed out. (connect timeout=12)'))"
     }
   ],
-  "atualizado_em": "2026-12-23T22:33:53Z",
-  "duracao_segundos": 5.61
+  "atualizado_em": "2026-12-24T04:52:26Z",
+  "duracao_segundos": 12.99
 }
