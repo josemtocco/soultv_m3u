@@ -18,6 +18,7 @@
     "TV Clube",
     "TV CNB",
     "Tv Estilo",
+    "TV Sonata",
     "Atitude New",
     "CANAL START",
     "RS SPORTS",
@@ -43,7 +44,6 @@
     "TV Marcheti",
     "VRT Channel",
     "WTV Brasil",
-    "TV A Folha",
     "Tv Grande Natal HDTV",
     "Pet Lovers TV",
     "TV + Pet",
@@ -83,6 +83,12 @@
   ],
   "falhas": [
     {
+      "name": "TV A Folha",
+      "url": "https://cdn-tiva-video01-logicahost-com-br.soultv.com.br/tvafolha/tvafolha/playlist.m3u8",
+      "status": "inativo",
+      "motivo": "HTTP 404, conteúdo não reconhecido como HLS"
+    },
+    {
       "name": "SescTV",
       "url": "https://hqf6tcxuhk.singularcdn.net.br/live/0195ede1-c23c-7078-8f2a-25f982a9fc91/playlist.m3u8",
       "status": "inativo",
@@ -95,18 +101,12 @@
       "motivo": "HTTP 403, conteúdo não reconhecido como HLS"
     },
     {
-      "name": "TV Sonata",
-      "url": "https://play.tvsonata.com.br/LiveApp/streams/tvsonata.m3u8",
-      "status": "inativo",
-      "motivo": "ConnectTimeout: HTTPSConnectionPool(host='play.tvsonata.com.br', port=443): Max retries exceeded with url: /LiveApp/streams/tvsonata.m3u8 (Caused by ConnectTimeoutError(<HTTPSConnection(host='play.tvsonata.com.br', port=443) at 0x7f55419214f0>, 'Connection to play.tvsonata.com.br timed out. (connect timeout=12)'))"
-    },
-    {
       "name": "Veza TV",
       "url": "https://vezatv.cdn.cportal.com.br/live/stream.m3u8",
       "status": "inativo",
       "motivo": "ConnectionError: HTTPSConnectionPool(host='vezatv.cdn.cportal.com.br', port=443): Max retries exceeded with url: /live/stream.m3u8 (Caused by NewConnectionError(\"HTTPSConnection(host='vezatv.cdn.cportal.com.br', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
     }
   ],
-  "atualizado_em": "2026-12-24T22:29:19Z",
-  "duracao_segundos": 13.68
+  "atualizado_em": "2026-12-25T04:38:43Z",
+  "duracao_segundos": 13.95
 }
