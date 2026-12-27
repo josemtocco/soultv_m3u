@@ -132,6 +132,17 @@
     "teste": "HTTP 206"
   },
   {
+    "id": "90",
+    "name": "Tv Estilo",
+    "logo": "https://stsoultvbrs.blob.core.windows.net/media/brand/Logo_TV_Estilo_png.png",
+    "url": "https://cdn-tiva-stmv8-samcast-com-br.soultv.com.br/tvestilo/tvestilo/playlist.m3u8",
+    "categories": [
+      "Entretenimento"
+    ],
+    "status": "ativo",
+    "teste": "HTTP 206"
+  },
+  {
     "id": "105",
     "name": "TV Sonata",
     "logo": "https://stsoultvbrs.blob.core.windows.net/media/brand/logo-tvsonata.png",
@@ -378,6 +389,17 @@
     "teste": "HTTP 206"
   },
   {
+    "id": "193",
+    "name": "TV Mais Brasil",
+    "logo": "https://stsoultvbrs.blob.core.windows.net/media/brand/TV_MAIS_BRASIL_LOGO_100x100.png",
+    "url": "https://cdn-tiva-stmv8-samcast-com-br.soultv.com.br/tvmaisbrasil/tvmaisbrasil/playlist.m3u8",
+    "categories": [
+      "Minas"
+    ],
+    "status": "ativo",
+    "teste": "HTTP 206"
+  },
+  {
     "id": "257",
     "name": "TV Marcheti",
     "logo": "https://stsoultvbrs.blob.core.windows.net/media/brand/logo_tv.fw_-_100_x_100.png",
@@ -409,17 +431,6 @@
     ],
     "status": "ativo",
     "teste": "HTTP 206"
-  },
-  {
-    "id": "87",
-    "name": "TV A Folha",
-    "logo": "https://stsoultvbrs.blob.core.windows.net/media/brand/logo-tvfolha_reduz.png",
-    "url": "https://cdn-tiva-video01-logicahost-com-br.soultv.com.br/tvafolha/tvafolha/playlist.m3u8",
-    "categories": [
-      "Música"
-    ],
-    "status": "ativo",
-    "teste": "HTTP 200"
   },
   {
     "id": "61",
@@ -620,18 +631,6 @@
     "teste": "HTTP 206"
   },
   {
-    "id": "55",
-    "name": "TV MAX",
-    "logo": "https://stsoultvbrs.blob.core.windows.net/media/brand/tvmax-logo.png",
-    "url": "https://cdn-tiva-video09-logicahost-com-br.soultv.com.br/tvmax/tvmax/playlist.m3u8",
-    "categories": [
-      "Regionais",
-      "Variedades"
-    ],
-    "status": "ativo",
-    "teste": "HTTP 200"
-  },
-  {
     "id": "218",
     "name": "TV Meio",
     "logo": "https://stsoultvbrs.blob.core.windows.net/media/brand/SOULTV-100x100px-.png",
@@ -746,6 +745,17 @@
     "name": "DM Kids TV",
     "logo": "https://stsoultvbrs.blob.core.windows.net/media/brand/Logo2_PNGHD_1.png",
     "url": "https://cdn-tiva-video03-logicahost-com-br.soultv.com.br/dmkidstv/dmkidstv/playlist.m3u8",
+    "categories": [
+      "Variedades"
+    ],
+    "status": "ativo",
+    "teste": "HTTP 200"
+  },
+  {
+    "id": "290",
+    "name": "Kanuca TV Brasil",
+    "logo": "https://stsoultvbrs.blob.core.windows.net/media/brand/Kanuca_TV_100x100.png",
+    "url": "https://cdn-tiva-video08-logicahost-com-br.soultv.com.br/kanucatv/kanucatv/playlist.m3u8",
     "categories": [
       "Variedades"
     ],
