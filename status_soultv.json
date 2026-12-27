@@ -3,8 +3,8 @@
   "fonte": "https://www.soultv.com.br/",
   "api": "https://cms.soultv.com.br/v1/brand?country=BR&language=pt&platform=web",
   "total_api": 78,
-  "total_ativos": 75,
-  "total_removidos_teste": 3,
+  "total_ativos": 73,
+  "total_removidos_teste": 5,
   "canais_ativos": [
     "Canal do Boi",
     "TV Folha do Campo",
@@ -18,7 +18,6 @@
     "Séries Classic",
     "TV Clube",
     "TV CNB",
-    "Tv Estilo",
     "TV Sonata",
     "Atitude New",
     "CANAL START",
@@ -41,7 +40,6 @@
     "AG Tv",
     "RIT TV",
     "TV Difusão",
-    "TV Mais Brasil",
     "TV Marcheti",
     "VRT Channel",
     "WTV Brasil",
@@ -74,8 +72,8 @@
     "Astral TV",
     "Tv Adorar",
     "Adesso TV",
+    "Canal 25",
     "DM Kids TV",
-    "Kanuca TV Brasil",
     "Kids Mais",
     "Rede SDP TV",
     "SBC",
@@ -96,12 +94,24 @@
       "motivo": "HTTP 403, conteúdo não reconhecido como HLS"
     },
     {
-      "name": "Canal 25",
-      "url": "https://cdn-tiva-stream01-msolutionbrasil-com-br.soultv.com.br/hls/canal25/live.m3u8",
+      "name": "Kanuca TV Brasil",
+      "url": "https://cdn-tiva-video08-logicahost-com-br.soultv.com.br/kanucatv/kanucatv/playlist.m3u8",
       "status": "inativo",
       "motivo": "HTTP 404, conteúdo não reconhecido como HLS"
+    },
+    {
+      "name": "TV Mais Brasil",
+      "url": "https://cdn-tiva-stmv8-samcast-com-br.soultv.com.br/tvmaisbrasil/tvmaisbrasil/playlist.m3u8",
+      "status": "inativo",
+      "motivo": "HTTP 403, conteúdo não reconhecido como HLS"
+    },
+    {
+      "name": "Tv Estilo",
+      "url": "https://cdn-tiva-stmv8-samcast-com-br.soultv.com.br/tvestilo/tvestilo/playlist.m3u8",
+      "status": "inativo",
+      "motivo": "ReadTimeout: HTTPSConnectionPool(host='cdn-tiva-stmv8-samcast-com-br.soultv.com.br', port=443): Read timed out. (read timeout=12)"
     }
   ],
-  "atualizado_em": "2026-12-27T04:17:29Z",
-  "duracao_segundos": 2.67
+  "atualizado_em": "2026-12-27T12:39:57Z",
+  "duracao_segundos": 13.68
 }

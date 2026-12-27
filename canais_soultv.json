@@ -132,17 +132,6 @@
     "teste": "HTTP 206"
   },
   {
-    "id": "90",
-    "name": "Tv Estilo",
-    "logo": "https://stsoultvbrs.blob.core.windows.net/media/brand/Logo_TV_Estilo_png.png",
-    "url": "https://cdn-tiva-stmv8-samcast-com-br.soultv.com.br/tvestilo/tvestilo/playlist.m3u8",
-    "categories": [
-      "Entretenimento"
-    ],
-    "status": "ativo",
-    "teste": "HTTP 206"
-  },
-  {
     "id": "105",
     "name": "TV Sonata",
     "logo": "https://stsoultvbrs.blob.core.windows.net/media/brand/logo-tvsonata.png",
@@ -382,17 +371,6 @@
     "name": "TV Difusão",
     "logo": "https://stsoultvbrs.blob.core.windows.net/media/brand/LOGO_TV_DIFUS%C3%83O_100x100px.png",
     "url": "https://cdn-tiva-tvdsoultv-acessaradios-com-br.soultv.com.br/tvdsoultv/tvdsoultv.stream/playlist.m3u8",
-    "categories": [
-      "Minas"
-    ],
-    "status": "ativo",
-    "teste": "HTTP 206"
-  },
-  {
-    "id": "193",
-    "name": "TV Mais Brasil",
-    "logo": "https://stsoultvbrs.blob.core.windows.net/media/brand/TV_MAIS_BRASIL_LOGO_100x100.png",
-    "url": "https://cdn-tiva-stmv8-samcast-com-br.soultv.com.br/tvmaisbrasil/tvmaisbrasil/playlist.m3u8",
     "categories": [
       "Minas"
     ],
@@ -753,21 +731,21 @@
     "teste": "HTTP 200"
   },
   {
-    "id": "247",
-    "name": "DM Kids TV",
-    "logo": "https://stsoultvbrs.blob.core.windows.net/media/brand/Logo2_PNGHD_1.png",
-    "url": "https://cdn-tiva-video03-logicahost-com-br.soultv.com.br/dmkidstv/dmkidstv/playlist.m3u8",
+    "id": "304",
+    "name": "Canal 25",
+    "logo": "https://stsoultvbrs.blob.core.windows.net/media/brand/Logotipo.png",
+    "url": "https://cdn-tiva-stream01-msolutionbrasil-com-br.soultv.com.br/hls/canal25/live.m3u8",
     "categories": [
       "Variedades"
     ],
     "status": "ativo",
-    "teste": "HTTP 200"
+    "teste": "HTTP 206"
   },
   {
-    "id": "290",
-    "name": "Kanuca TV Brasil",
-    "logo": "https://stsoultvbrs.blob.core.windows.net/media/brand/Kanuca_TV_100x100.png",
-    "url": "https://cdn-tiva-video08-logicahost-com-br.soultv.com.br/kanucatv/kanucatv/playlist.m3u8",
+    "id": "247",
+    "name": "DM Kids TV",
+    "logo": "https://stsoultvbrs.blob.core.windows.net/media/brand/Logo2_PNGHD_1.png",
+    "url": "https://cdn-tiva-video03-logicahost-com-br.soultv.com.br/dmkidstv/dmkidstv/playlist.m3u8",
     "categories": [
       "Variedades"
     ],
