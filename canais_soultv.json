@@ -433,6 +433,17 @@
     "teste": "HTTP 206"
   },
   {
+    "id": "87",
+    "name": "TV A Folha",
+    "logo": "https://stsoultvbrs.blob.core.windows.net/media/brand/logo-tvfolha_reduz.png",
+    "url": "https://cdn-tiva-video01-logicahost-com-br.soultv.com.br/tvafolha/tvafolha/playlist.m3u8",
+    "categories": [
+      "Música"
+    ],
+    "status": "ativo",
+    "teste": "HTTP 200"
+  },
+  {
     "id": "61",
     "name": "Tv Grande Natal HDTV",
     "logo": "https://stsoultvbrs.blob.core.windows.net/media/brand/logo-tvgrande_oWDAuUv_6EznC9m.jpg",
@@ -631,6 +642,18 @@
     "teste": "HTTP 206"
   },
   {
+    "id": "55",
+    "name": "TV MAX",
+    "logo": "https://stsoultvbrs.blob.core.windows.net/media/brand/tvmax-logo.png",
+    "url": "https://cdn-tiva-video09-logicahost-com-br.soultv.com.br/tvmax/tvmax/playlist.m3u8",
+    "categories": [
+      "Regionais",
+      "Variedades"
+    ],
+    "status": "ativo",
+    "teste": "HTTP 200"
+  },
+  {
     "id": "218",
     "name": "TV Meio",
     "logo": "https://stsoultvbrs.blob.core.windows.net/media/brand/SOULTV-100x100px-.png",
@@ -745,17 +768,6 @@
     "name": "DM Kids TV",
     "logo": "https://stsoultvbrs.blob.core.windows.net/media/brand/Logo2_PNGHD_1.png",
     "url": "https://cdn-tiva-video03-logicahost-com-br.soultv.com.br/dmkidstv/dmkidstv/playlist.m3u8",
-    "categories": [
-      "Variedades"
-    ],
-    "status": "ativo",
-    "teste": "HTTP 200"
-  },
-  {
-    "id": "290",
-    "name": "Kanuca TV Brasil",
-    "logo": "https://stsoultvbrs.blob.core.windows.net/media/brand/Kanuca_TV_100x100.png",
-    "url": "https://cdn-tiva-video08-logicahost-com-br.soultv.com.br/kanucatv/kanucatv/playlist.m3u8",
     "categories": [
       "Variedades"
     ],

@@ -3,8 +3,8 @@
   "fonte": "https://www.soultv.com.br/",
   "api": "https://cms.soultv.com.br/v1/brand?country=BR&language=pt&platform=web",
   "total_api": 78,
-  "total_ativos": 74,
-  "total_removidos_teste": 4,
+  "total_ativos": 75,
+  "total_removidos_teste": 3,
   "canais_ativos": [
     "Canal do Boi",
     "TV Folha do Campo",
@@ -45,6 +45,7 @@
     "TV Marcheti",
     "VRT Channel",
     "WTV Brasil",
+    "TV A Folha",
     "Tv Grande Natal HDTV",
     "Pet Lovers TV",
     "TV + Pet",
@@ -63,6 +64,7 @@
     "TV Diário do Sertão",
     "TV IN",
     "Tv Life America",
+    "TV MAX",
     "TV Meio",
     "Tv Mogiana",
     "Tv Nordestina",
@@ -74,7 +76,6 @@
     "Adesso TV",
     "Canal 25",
     "DM Kids TV",
-    "Kanuca TV Brasil",
     "Kids Mais",
     "Rede SDP TV",
     "SBC",
@@ -82,18 +83,6 @@
     "TV Rede Mais Familia"
   ],
   "falhas": [
-    {
-      "name": "TV MAX",
-      "url": "https://cdn-tiva-video09-logicahost-com-br.soultv.com.br/tvmax/tvmax/playlist.m3u8",
-      "status": "inativo",
-      "motivo": "HTTP 404, conteúdo não reconhecido como HLS"
-    },
-    {
-      "name": "TV A Folha",
-      "url": "https://cdn-tiva-video01-logicahost-com-br.soultv.com.br/tvafolha/tvafolha/playlist.m3u8",
-      "status": "inativo",
-      "motivo": "HTTP 404, conteúdo não reconhecido como HLS"
-    },
     {
       "name": "SescTV",
       "url": "https://hqf6tcxuhk.singularcdn.net.br/live/0195ede1-c23c-7078-8f2a-25f982a9fc91/playlist.m3u8",
@@ -105,8 +94,14 @@
       "url": "https://stmv4.voxtvhd.com.br/carlosdavi6787/carlosdavi6787/playlist.m3u8",
       "status": "inativo",
       "motivo": "HTTP 403, conteúdo não reconhecido como HLS"
+    },
+    {
+      "name": "Kanuca TV Brasil",
+      "url": "https://cdn-tiva-video08-logicahost-com-br.soultv.com.br/kanucatv/kanucatv/playlist.m3u8",
+      "status": "inativo",
+      "motivo": "HTTP 404, conteúdo não reconhecido como HLS"
     }
   ],
-  "atualizado_em": "2026-12-27T21:53:00Z",
-  "duracao_segundos": 4.72
+  "atualizado_em": "2026-12-28T04:46:11Z",
+  "duracao_segundos": 7.11
 }
