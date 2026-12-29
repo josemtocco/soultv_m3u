@@ -19,7 +19,6 @@
     "TV Clube",
     "TV CNB",
     "Tv Estilo",
-    "TV Sonata",
     "Atitude New",
     "CANAL START",
     "RS SPORTS",
@@ -62,6 +61,7 @@
     "TV Alagoinha",
     "TV Alternativa",
     "TV Diário do Sertão",
+    "TV IN",
     "Tv Life America",
     "TV MAX",
     "TV Meio",
@@ -96,12 +96,12 @@
       "motivo": "HTTP 403, conteúdo não reconhecido como HLS"
     },
     {
-      "name": "TV IN",
-      "url": "https://live.tvinterior.com.br/hls/stream.m3u8",
+      "name": "TV Sonata",
+      "url": "https://play.tvsonata.com.br/LiveApp/streams/tvsonata.m3u8",
       "status": "inativo",
-      "motivo": "ConnectionError: HTTPSConnectionPool(host='live.tvinterior.com.br', port=443): Max retries exceeded with url: /hls/stream.m3u8 (Caused by NewConnectionError(\"HTTPSConnection(host='live.tvinterior.com.br', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
+      "motivo": "ConnectTimeout: HTTPSConnectionPool(host='play.tvsonata.com.br', port=443): Max retries exceeded with url: /LiveApp/streams/tvsonata.m3u8 (Caused by ConnectTimeoutError(<HTTPSConnection(host='play.tvsonata.com.br', port=443) at 0x7f5f722bd460>, 'Connection to play.tvsonata.com.br timed out. (connect timeout=12)'))"
     }
   ],
-  "atualizado_em": "2026-12-29T01:29:00Z",
-  "duracao_segundos": 12.92
+  "atualizado_em": "2026-12-29T14:32:41Z",
+  "duracao_segundos": 12.71
 }
