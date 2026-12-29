@@ -143,6 +143,17 @@
     "teste": "HTTP 206"
   },
   {
+    "id": "105",
+    "name": "TV Sonata",
+    "logo": "https://stsoultvbrs.blob.core.windows.net/media/brand/logo-tvsonata.png",
+    "url": "https://play.tvsonata.com.br/LiveApp/streams/tvsonata.m3u8",
+    "categories": [
+      "Entretenimento"
+    ],
+    "status": "ativo",
+    "teste": "HTTP 206"
+  },
+  {
     "id": "266",
     "name": "Atitude New",
     "logo": "https://stsoultvbrs.blob.core.windows.net/media/brand/tv_atitude_logo_100x100.png",
@@ -212,7 +223,7 @@
   {
     "id": "349",
     "name": "NOVA QTV",
-    "logo": "https://stsoultvbrs.blob.core.windows.net/media/brand/nova.png",
+    "logo": "https://stsoultvbrs.blob.core.windows.net/media/brand/novaqtv_marca_dagua_100x100.png",
     "url": "https://stmv7.samcast.com.br/armando4403/armando4403/playlist.m3u8",
     "categories": [
       "Filmes / Séries"
