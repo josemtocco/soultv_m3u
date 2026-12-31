@@ -121,6 +121,17 @@
     "teste": "HTTP 206"
   },
   {
+    "id": "90",
+    "name": "Tv Estilo",
+    "logo": "https://stsoultvbrs.blob.core.windows.net/media/brand/Logo_TV_Estilo_png.png",
+    "url": "https://cdn-tiva-stmv8-samcast-com-br.soultv.com.br/tvestilo/tvestilo/playlist.m3u8",
+    "categories": [
+      "Entretenimento"
+    ],
+    "status": "ativo",
+    "teste": "HTTP 206"
+  },
+  {
     "id": "105",
     "name": "TV Sonata",
     "logo": "https://stsoultvbrs.blob.core.windows.net/media/brand/logo-tvsonata.png",
@@ -687,6 +698,17 @@
     "teste": "HTTP 200"
   },
   {
+    "id": "177",
+    "name": "TV Votorantim",
+    "logo": "https://stsoultvbrs.blob.core.windows.net/media/brand/TVV_100px.png",
+    "url": "https://cdn-tiva-br5093-streamingdevideo-com-br.soultv.com.br/tvv/tvv/playlist.m3u8",
+    "categories": [
+      "Regionais"
+    ],
+    "status": "ativo",
+    "teste": "HTTP 206"
+  },
+  {
     "id": "137",
     "name": "Astral TV",
     "logo": "https://stsoultvbrs.blob.core.windows.net/media/brand/Logoclaro_100X100px.png",
@@ -707,6 +729,17 @@
     ],
     "status": "ativo",
     "teste": "HTTP 206"
+  },
+  {
+    "id": "126",
+    "name": "Adesso TV",
+    "logo": "https://stsoultvbrs.blob.core.windows.net/media/brand/Logotipo_100x100_transp.png",
+    "url": "https://cdn.jmvstream.com/w/LVW-9715/LVW9715_12B26T62tm/playlist.m3u8",
+    "categories": [
+      "Variedades"
+    ],
+    "status": "ativo",
+    "teste": "HTTP 200"
   },
   {
     "id": "247",
@@ -757,6 +790,17 @@
     "name": "SBC",
     "logo": "https://stsoultvbrs.blob.core.windows.net/media/brand/logo_SBC_100_x_100.png",
     "url": "https://cdn-tiva-video01-brascast-com.soultv.com.br/rede1250/rede1250/playlist.m3u8",
+    "categories": [
+      "Variedades"
+    ],
+    "status": "ativo",
+    "teste": "HTTP 206"
+  },
+  {
+    "id": "332",
+    "name": "TV Judaica",
+    "logo": "https://stsoultvbrs.blob.core.windows.net/media/brand/TV_Judaica_100x100.png",
+    "url": "https://cdn-tiva-br5093-streamingdevideo-com-br.soultv.com.br/tvjudaica/tvjudaica/playlist.m3u8",
     "categories": [
       "Variedades"
     ],
