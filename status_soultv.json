@@ -3,10 +3,9 @@
   "fonte": "https://www.soultv.com.br/",
   "api": "https://cms.soultv.com.br/v1/brand?country=BR&language=pt&platform=web",
   "total_api": 78,
-  "total_ativos": 75,
-  "total_removidos_teste": 3,
+  "total_ativos": 70,
+  "total_removidos_teste": 8,
   "canais_ativos": [
-    "Canal do Boi",
     "TV Folha do Campo",
     "Tv História",
     "Veza TV",
@@ -18,7 +17,6 @@
     "Séries Classic",
     "TV Clube",
     "TV CNB",
-    "Tv Estilo",
     "TV Sonata",
     "Atitude New",
     "CANAL START",
@@ -70,16 +68,13 @@
     "Tv Nordestina",
     "Tv Nova Nordeste",
     "TV PAMPA",
-    "TV Votorantim",
     "Astral TV",
     "Tv Adorar",
-    "Adesso TV",
     "DM Kids TV",
     "Kanuca TV Brasil",
     "Kids Mais",
     "Rede SDP TV",
     "SBC",
-    "TV Judaica",
     "TV Rede Mais Familia"
   ],
   "falhas": [
@@ -88,6 +83,18 @@
       "url": "https://hqf6tcxuhk.singularcdn.net.br/live/0195ede1-c23c-7078-8f2a-25f982a9fc91/playlist.m3u8",
       "status": "inativo",
       "motivo": "HTTP 403, conteúdo não reconhecido como HLS"
+    },
+    {
+      "name": "Adesso TV",
+      "url": "https://cdn.jmvstream.com/w/LVW-9715/LVW9715_12B26T62tm/playlist.m3u8",
+      "status": "inativo",
+      "motivo": "HTTP 404, conteúdo não reconhecido como HLS"
+    },
+    {
+      "name": "Canal do Boi",
+      "url": "https://cdn-tiva-aovivo3-equipea-com-br.soultv.com.br/aovivort/streams/FGPjVZA1EidEnBCn5502382962900440.m3u8",
+      "status": "inativo",
+      "motivo": "HTTP 404, conteúdo não reconhecido como HLS"
     },
     {
       "name": "Hip Hop Vai Além TV",
@@ -100,8 +107,26 @@
       "url": "https://cdn-tiva-stream01-msolutionbrasil-com-br.soultv.com.br/hls/canal25/live.m3u8",
       "status": "inativo",
       "motivo": "HTTP 404, conteúdo não reconhecido como HLS"
+    },
+    {
+      "name": "Tv Estilo",
+      "url": "https://cdn-tiva-stmv8-samcast-com-br.soultv.com.br/tvestilo/tvestilo/playlist.m3u8",
+      "status": "inativo",
+      "motivo": "HTTP 403, conteúdo não reconhecido como HLS"
+    },
+    {
+      "name": "TV Judaica",
+      "url": "https://cdn-tiva-br5093-streamingdevideo-com-br.soultv.com.br/tvjudaica/tvjudaica/playlist.m3u8",
+      "status": "inativo",
+      "motivo": "ReadTimeout: HTTPSConnectionPool(host='cdn-tiva-br5093-streamingdevideo-com-br.soultv.com.br', port=443): Read timed out. (read timeout=12)"
+    },
+    {
+      "name": "TV Votorantim",
+      "url": "https://cdn-tiva-br5093-streamingdevideo-com-br.soultv.com.br/tvv/tvv/playlist.m3u8",
+      "status": "inativo",
+      "motivo": "ReadTimeout: HTTPSConnectionPool(host='cdn-tiva-br5093-streamingdevideo-com-br.soultv.com.br', port=443): Read timed out. (read timeout=12)"
     }
   ],
-  "atualizado_em": "2026-12-31T04:58:58Z",
-  "duracao_segundos": 2.8
+  "atualizado_em": "2026-12-31T13:53:33Z",
+  "duracao_segundos": 14.04
 }
