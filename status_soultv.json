@@ -3,12 +3,11 @@
   "fonte": "https://www.soultv.com.br/",
   "api": "https://cms.soultv.com.br/v1/brand?country=BR&language=pt&platform=web",
   "total_api": 78,
-  "total_ativos": 73,
-  "total_removidos_teste": 5,
+  "total_ativos": 70,
+  "total_removidos_teste": 8,
   "canais_ativos": [
     "TV Folha do Campo",
     "Tv História",
-    "Veza TV",
     "Viva e Eduque",
     "AWTV",
     "Q Tal Channel",
@@ -17,7 +16,7 @@
     "Séries Classic",
     "TV Clube",
     "TV CNB",
-    "TV Sonata",
+    "Tv Estilo",
     "Atitude New",
     "CANAL START",
     "RS SPORTS",
@@ -43,14 +42,12 @@
     "TV Marcheti",
     "VRT Channel",
     "WTV Brasil",
-    "TV A Folha",
     "Tv Grande Natal HDTV",
     "Pet Lovers TV",
     "TV + Pet",
     "40 gtv",
     "Amazon Sat",
     "America TV",
-    "Canal TVC",
     "OK TV",
     "POA Streaming TV",
     "Primer TV",
@@ -82,14 +79,14 @@
   ],
   "falhas": [
     {
-      "name": "SescTV",
-      "url": "https://hqf6tcxuhk.singularcdn.net.br/live/0195ede1-c23c-7078-8f2a-25f982a9fc91/playlist.m3u8",
+      "name": "TV A Folha",
+      "url": "https://cdn-tiva-video01-logicahost-com-br.soultv.com.br/tvafolha/tvafolha/playlist.m3u8",
       "status": "inativo",
-      "motivo": "HTTP 403, conteúdo não reconhecido como HLS"
+      "motivo": "HTTP 404, conteúdo não reconhecido como HLS"
     },
     {
-      "name": "Hip Hop Vai Além TV",
-      "url": "https://stmv4.voxtvhd.com.br/carlosdavi6787/carlosdavi6787/playlist.m3u8",
+      "name": "SescTV",
+      "url": "https://hqf6tcxuhk.singularcdn.net.br/live/0195ede1-c23c-7078-8f2a-25f982a9fc91/playlist.m3u8",
       "status": "inativo",
       "motivo": "HTTP 403, conteúdo não reconhecido como HLS"
     },
@@ -106,12 +103,30 @@
       "motivo": "HTTP 404, conteúdo não reconhecido como HLS"
     },
     {
-      "name": "Tv Estilo",
-      "url": "https://cdn-tiva-stmv8-samcast-com-br.soultv.com.br/tvestilo/tvestilo/playlist.m3u8",
+      "name": "Hip Hop Vai Além TV",
+      "url": "https://stmv4.voxtvhd.com.br/carlosdavi6787/carlosdavi6787/playlist.m3u8",
       "status": "inativo",
-      "motivo": "ReadTimeout: HTTPSConnectionPool(host='cdn-tiva-stmv8-samcast-com-br.soultv.com.br', port=443): Read timed out. (read timeout=12)"
+      "motivo": "HTTP 403, conteúdo não reconhecido como HLS"
+    },
+    {
+      "name": "TV Sonata",
+      "url": "https://play.tvsonata.com.br/LiveApp/streams/tvsonata.m3u8",
+      "status": "inativo",
+      "motivo": "ConnectTimeout: HTTPSConnectionPool(host='play.tvsonata.com.br', port=443): Max retries exceeded with url: /LiveApp/streams/tvsonata.m3u8 (Caused by ConnectTimeoutError(<HTTPSConnection(host='play.tvsonata.com.br', port=443) at 0x7f8194fdd370>, 'Connection to play.tvsonata.com.br timed out. (connect timeout=12)'))"
+    },
+    {
+      "name": "Veza TV",
+      "url": "https://vezatv.cdn.cportal.com.br/live/stream.m3u8",
+      "status": "inativo",
+      "motivo": "ConnectionError: HTTPSConnectionPool(host='vezatv.cdn.cportal.com.br', port=443): Max retries exceeded with url: /live/stream.m3u8 (Caused by NewConnectionError(\"HTTPSConnection(host='vezatv.cdn.cportal.com.br', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
+    },
+    {
+      "name": "Canal TVC",
+      "url": "https://cdn-tiva-stmv1-voxtvhd-com-br.soultv.com.br/canaltvc/canaltvc/playlist.m3u8",
+      "status": "inativo",
+      "motivo": "ReadTimeout: HTTPSConnectionPool(host='cdn-tiva-stmv1-voxtvhd-com-br.soultv.com.br', port=443): Read timed out. (read timeout=12)"
     }
   ],
-  "atualizado_em": "2027-01-01T14:29:33Z",
-  "duracao_segundos": 12.87
+  "atualizado_em": "2027-01-01T23:15:10Z",
+  "duracao_segundos": 14.08
 }
