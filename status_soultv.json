@@ -3,8 +3,8 @@
   "fonte": "https://www.soultv.com.br/",
   "api": "https://cms.soultv.com.br/v1/brand?country=BR&language=pt&platform=web",
   "total_api": 78,
-  "total_ativos": 74,
-  "total_removidos_teste": 4,
+  "total_ativos": 73,
+  "total_removidos_teste": 5,
   "canais_ativos": [
     "TV Folha do Campo",
     "Tv História",
@@ -17,7 +17,6 @@
     "Séries Classic",
     "TV Clube",
     "TV CNB",
-    "Tv Estilo",
     "TV Sonata",
     "Atitude New",
     "CANAL START",
@@ -105,8 +104,14 @@
       "url": "https://cdn-tiva-stream01-msolutionbrasil-com-br.soultv.com.br/hls/canal25/live.m3u8",
       "status": "inativo",
       "motivo": "HTTP 404, conteúdo não reconhecido como HLS"
+    },
+    {
+      "name": "Tv Estilo",
+      "url": "https://cdn-tiva-stmv8-samcast-com-br.soultv.com.br/tvestilo/tvestilo/playlist.m3u8",
+      "status": "inativo",
+      "motivo": "ReadTimeout: HTTPSConnectionPool(host='cdn-tiva-stmv8-samcast-com-br.soultv.com.br', port=443): Read timed out. (read timeout=12)"
     }
   ],
-  "atualizado_em": "2027-01-01T05:21:18Z",
-  "duracao_segundos": 5.36
+  "atualizado_em": "2027-01-01T14:29:33Z",
+  "duracao_segundos": 12.87
 }

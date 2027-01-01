@@ -34,9 +34,6 @@ https://cdn-tiva-stream-ecast-com-br.soultv.com.br/jonas-silva/index.m3u8
 #EXTINF:-1 tvg-id="127" tvg-name="TV CNB" tvg-logo="https://stsoultvbrs.blob.core.windows.net/media/brand/100x100_1ET0LFK.png" group-title="Entretenimento",TV CNB
 https://cdn-tiva-5cf4a2c2512a2-streamlock-net.soultv.com.br/tvcnb/tvcnb/playlist.m3u8
 
-#EXTINF:-1 tvg-id="90" tvg-name="Tv Estilo" tvg-logo="https://stsoultvbrs.blob.core.windows.net/media/brand/Logo_TV_Estilo_png.png" group-title="Entretenimento",Tv Estilo
-https://cdn-tiva-stmv8-samcast-com-br.soultv.com.br/tvestilo/tvestilo/playlist.m3u8
-
 #EXTINF:-1 tvg-id="105" tvg-name="TV Sonata" tvg-logo="https://stsoultvbrs.blob.core.windows.net/media/brand/logo-tvsonata.png" group-title="Entretenimento",TV Sonata
 https://play.tvsonata.com.br/LiveApp/streams/tvsonata.m3u8
 
