@@ -22,6 +22,17 @@
     "teste": "HTTP 200"
   },
   {
+    "id": "235",
+    "name": "Veza TV",
+    "logo": "https://stsoultvbrs.blob.core.windows.net/media/brand/VezaTV_Branco_-_Logo_1_4naHcCE.png",
+    "url": "https://vezatv.cdn.cportal.com.br/live/stream.m3u8",
+    "categories": [
+      "Cultura"
+    ],
+    "status": "ativo",
+    "teste": "HTTP 206"
+  },
+  {
     "id": "209",
     "name": "Viva e Eduque",
     "logo": "https://stsoultvbrs.blob.core.windows.net/media/brand/Logo_VIVAEDUQUE-100x100.png",
@@ -114,6 +125,17 @@
     "name": "Tv Estilo",
     "logo": "https://stsoultvbrs.blob.core.windows.net/media/brand/Logo_TV_Estilo_png.png",
     "url": "https://cdn-tiva-stmv8-samcast-com-br.soultv.com.br/tvestilo/tvestilo/playlist.m3u8",
+    "categories": [
+      "Entretenimento"
+    ],
+    "status": "ativo",
+    "teste": "HTTP 206"
+  },
+  {
+    "id": "105",
+    "name": "TV Sonata",
+    "logo": "https://stsoultvbrs.blob.core.windows.net/media/brand/logo-tvsonata.png",
+    "url": "https://play.tvsonata.com.br/LiveApp/streams/tvsonata.m3u8",
     "categories": [
       "Entretenimento"
     ],
@@ -464,6 +486,17 @@
     ],
     "status": "ativo",
     "teste": "HTTP 200"
+  },
+  {
+    "id": "229",
+    "name": "Canal TVC",
+    "logo": "https://stsoultvbrs.blob.core.windows.net/media/brand/logo_tvc_100x100_soul_tv.png",
+    "url": "https://cdn-tiva-stmv1-voxtvhd-com-br.soultv.com.br/canaltvc/canaltvc/playlist.m3u8",
+    "categories": [
+      "Regionais"
+    ],
+    "status": "ativo",
+    "teste": "HTTP 206"
   },
   {
     "id": "204",
